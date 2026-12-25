@@ -60,6 +60,12 @@
   </ol>
 </details>
 
+<div align="center">
+  <a href="https://youtu.be/pEY_2cCReog"><img src="docs/trailer.jpg" alt="Watch the CHBalls trailer on YouTube: the handheld with a bowling game on its screen, balls flying out of it, and a grinning 8 ball" width="640"></a>
+  <br>
+  <a href="https://youtu.be/pEY_2cCReog"><strong>Watch the trailer »</strong></a>
+</div>
+
 ## About the collection
 
 CHBalls is the sequel to [CHGame][chgame-url]'s casino cart: a neon hall
