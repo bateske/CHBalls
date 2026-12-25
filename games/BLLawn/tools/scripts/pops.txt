@@ -1,0 +1,27 @@
+# The pops (DESIGN.md, sizzle pass): the human's ball played by the AI at
+# full skill toward the jack, frames through the stop for the banner and
+# the rainbow, then an end to its count.
+say JP0
+wait 40
+tap A
+wait 10
+say A 0 150
+idle 1
+say C 255
+wait 2
+snap p1_release
+phase 3 0
+snap p2_stop
+wait 4
+snap p3_pop
+wait 10
+snap p4_pop
+idle 1
+say X
+phase 4 30
+wait 8
+snap p5_count
+wait 40
+snap p6_end
+wait 12
+snap p7_end

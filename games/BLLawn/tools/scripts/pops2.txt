@@ -1,0 +1,32 @@
+# Great shots for the rainbow pops: the AI at full skill plays the human's
+# curling stones and shuffle discs (DESIGN.md, sizzle pass).
+say JP2
+wait 40
+tap A
+wait 10
+say C 255
+phase 3 0
+snap c1
+wait 5
+snap c2
+idle 1
+say C 255
+phase 3 0
+snap c3
+wait 5
+snap c4
+say JP1
+wait 40
+tap A
+wait 10
+say C 255
+phase 3 0
+snap s1
+wait 5
+snap s2
+idle 1
+say C 255
+phase 3 0
+snap s3
+wait 5
+snap s4

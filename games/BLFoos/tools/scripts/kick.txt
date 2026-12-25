@@ -1,0 +1,32 @@
+# A human kick: the ball parked in front of your midfield, A held to wind up, released to shoot.
+say JP5
+wait 30
+tap A
+wait 70
+say B 540 320 20000 20000
+wait 30
+snap k0
+hold A
+wait 6
+snap k1
+wait 12
+snap k2
+release
+wait 2
+snap k3
+wait 4
+snap k4
+wait 30
+snap k5
+tap SELECT
+say B 540 320 20000 20000
+wait 30
+snap t0
+hold A
+wait 14
+snap t1
+release
+wait 3
+snap t2
+wait 20
+snap t3

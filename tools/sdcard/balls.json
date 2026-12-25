@@ -1,0 +1,125 @@
+{
+  "_comment": "The CHBalls cart, a recipe for CHGame's `chgame cart build` (run tools/card.py from the repository root: sketches are paths from there). menu.png beside this file is the text menu's picture and art/list-*.png its folders'; art/ also holds the graphic menu's: the cover (the splash), each folder's, and in art/system its own screens (how it works, installed, no picture, no cover, errors 1-5). tools/sdcard/covers.py paints them all from their recipes in art/src (CHGame docs/cover-art.md, docs/menu-image.md); edit a recipe, run it, then tools/card.py.",
+  "title": "CHGame Balls",
+  "version": "1.0.0",
+  "author": "bateske",
+  "license": "MIT",
+  "description": "CHBalls, the sequel to the casino: eighteen ball games with real rolling spheres, a strategy view and a 3D view.",
+  "url": "https://github.com/bateske/CHBalls",
+  "menu": {
+    "background": "menu.png",
+    "cover": "art/cover.png",
+    "about": "art/system/about.png",
+    "systemImages": {
+      "installed": "art/system/installed.png",
+      "game": "art/system/game.png",
+      "folder": "art/system/folder.png",
+      "error-1": "art/system/error-1.png",
+      "error-2": "art/system/error-2.png",
+      "error-3": "art/system/error-3.png",
+      "error-4": "art/system/error-4.png",
+      "error-5": "art/system/error-5.png"
+    },
+    "folders": [
+      {
+        "name": "TABLE",
+        "cover": "art/table.png",
+        "background": "art/list-table.png"
+      },
+      {
+        "name": "ARCADE",
+        "cover": "art/arcade.png",
+        "background": "art/list-arcade.png"
+      },
+      {
+        "name": "LANES",
+        "cover": "art/lanes.png",
+        "background": "art/list-lanes.png"
+      },
+      {
+        "name": "GOLF",
+        "cover": "art/golf.png",
+        "background": "art/list-golf.png"
+      },
+      {
+        "name": "SPORTS",
+        "cover": "art/sports.png",
+        "background": "art/list-sports.png"
+      }
+    ]
+  },
+  "games": [
+    {
+      "sketch": "games/BLSoccer",
+      "folder": "SPORTS"
+    },
+    {
+      "sketch": "games/BLBasket",
+      "folder": "SPORTS"
+    },
+    {
+      "sketch": "games/BLBaseball",
+      "folder": "SPORTS"
+    },
+    {
+      "sketch": "games/BLFootball",
+      "folder": "SPORTS"
+    },
+    {
+      "sketch": "games/BLPool",
+      "folder": "TABLE"
+    },
+    {
+      "sketch": "games/BLAirHockey",
+      "folder": "TABLE"
+    },
+    {
+      "sketch": "games/BLFoos",
+      "folder": "TABLE"
+    },
+    {
+      "sketch": "games/BLPong",
+      "folder": "TABLE"
+    },
+    {
+      "sketch": "games/BLPinball",
+      "folder": "ARCADE"
+    },
+    {
+      "sketch": "games/BLPachinko",
+      "folder": "ARCADE"
+    },
+    {
+      "sketch": "games/BLSkee",
+      "folder": "ARCADE"
+    },
+    {
+      "sketch": "games/BLMarble",
+      "folder": "ARCADE"
+    },
+    {
+      "sketch": "games/BLBowl",
+      "folder": "LANES"
+    },
+    {
+      "sketch": "games/BLLawn",
+      "folder": "LANES"
+    },
+    {
+      "sketch": "games/BLBeerPong",
+      "folder": "LANES"
+    },
+    {
+      "sketch": "games/BLDodge",
+      "folder": "LANES"
+    },
+    {
+      "sketch": "games/BLGolf",
+      "folder": "GOLF"
+    },
+    {
+      "sketch": "games/BLMiniGolf",
+      "folder": "GOLF"
+    }
+  ]
+}

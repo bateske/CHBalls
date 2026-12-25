@@ -1,0 +1,319 @@
+# All 25 source-derived arrival maps and gameplay tees.
+wait 30
+snap title
+tap A
+wait 5
+snap menu
+
+# 0: Pine Valley
+say JG0
+say JPS0
+wait 24
+snap pine_valley_arrival
+tap A
+idle 5
+snap pine_valley_tee
+
+# 1: Cypress Point
+say JG1
+say JPS0
+wait 24
+snap cypress_point_arrival
+tap A
+idle 5
+snap cypress_point_tee
+
+# 2: St. Andrews (Old Course)
+say JG2
+say JPS0
+wait 24
+snap st_andrews_old_arrival
+tap A
+idle 5
+snap st_andrews_old_tee
+
+# 3: Royal County Down (Championship)
+say JG3
+say JPS0
+wait 24
+snap royal_county_down_arrival
+tap A
+idle 5
+snap royal_county_down_tee
+
+# 4: Shinnecock Hills
+say JG4
+say JPS0
+wait 24
+snap shinnecock_hills_arrival
+tap A
+idle 5
+snap shinnecock_hills_tee
+
+# 5: National Golf Links of America
+say JG5
+say JPS0
+wait 24
+snap national_golf_links_arrival
+tap A
+idle 5
+snap national_golf_links_tee
+
+# 6: Royal Melbourne (West)
+say JG6
+say JPS0
+wait 24
+snap royal_melbourne_west_arrival
+tap A
+idle 5
+snap royal_melbourne_west_tee
+
+# 7: Augusta National
+say JG7
+say JPS0
+wait 24
+snap augusta_national_arrival
+tap A
+idle 5
+snap augusta_national_tee
+
+# 8: Oakmont
+say JG8
+say JPS0
+wait 24
+snap oakmont_arrival
+tap A
+idle 5
+snap oakmont_tee
+
+# 9: Sand Hills
+say JG9
+say JPS0
+wait 24
+snap sand_hills_arrival
+tap A
+idle 5
+snap sand_hills_tee
+
+# 10: Muirfield
+say JG10
+say JPS0
+wait 24
+snap muirfield_arrival
+tap A
+idle 5
+snap muirfield_tee
+
+# 11: Royal Dornoch (Championship)
+say JG11
+say JPS0
+wait 24
+snap royal_dornoch_arrival
+tap A
+idle 5
+snap royal_dornoch_tee
+
+# 12: Merion (East)
+say JG12
+say JPS0
+wait 24
+snap merion_east_arrival
+tap A
+idle 5
+snap merion_east_tee
+
+# 13: Royal Portrush (Dunluce)
+say JG13
+say JPS0
+wait 24
+snap royal_portrush_arrival
+tap A
+idle 5
+snap royal_portrush_tee
+
+# 14: Pebble Beach
+say JG14
+say JPS0
+wait 24
+snap pebble_beach_arrival
+tap A
+idle 5
+snap pebble_beach_tee
+
+# 15: Fishers Island
+say JG15
+say JPS0
+wait 24
+snap fishers_island_arrival
+tap A
+idle 5
+snap fishers_island_tee
+
+# 16: Chicago Golf Club
+say JG16
+say JPS0
+wait 24
+snap chicago_golf_club_arrival
+tap A
+idle 5
+snap chicago_golf_club_tee
+
+# 17: Trump Turnberry (Ailsa)
+say JG17
+say JPS0
+wait 24
+snap turnberry_ailsa_arrival
+tap A
+idle 5
+snap turnberry_ailsa_tee
+
+# 18: Tara Iti
+say JG18
+say JPS0
+wait 24
+snap tara_iti_arrival
+tap A
+idle 5
+snap tara_iti_tee
+
+# 19: Pinehurst (No. 2)
+say JG19
+say JPS0
+wait 24
+snap pinehurst_no2_arrival
+tap A
+idle 5
+snap pinehurst_no2_tee
+
+# 20: Los Angeles Country Club (North)
+say JG20
+say JPS0
+wait 24
+snap los_angeles_north_arrival
+tap A
+idle 5
+snap los_angeles_north_tee
+
+# 21: Sunningdale (Old)
+say JG21
+say JPS0
+wait 24
+snap sunningdale_old_arrival
+tap A
+idle 5
+snap sunningdale_old_tee
+
+# 22: Friar's Head
+say JG22
+say JPS0
+wait 24
+snap friars_head_arrival
+tap A
+idle 5
+snap friars_head_tee
+
+# 23: Kingston Heath
+say JG23
+say JPS0
+wait 24
+snap kingston_heath_arrival
+tap A
+idle 5
+snap kingston_heath_tee
+
+# 24: North Berwick (West)
+say JG24
+say JPS0
+wait 24
+snap north_berwick_west_arrival
+tap A
+idle 5
+snap north_berwick_west_tee
+
+# Detailed geometry: pebble_7
+say JG14
+say JPS6
+wait 24
+tap A
+idle 5
+snap pebble_7_tee
+hold B
+wait 4
+snap pebble_7_whole_hole
+release
+wait 2
+say C
+wait 65
+snap pebble_7_flight
+idle 5
+snap pebble_7_landing
+tap SELECT
+wait 4
+snap pebble_7_strategy
+tap SELECT
+
+# Detailed geometry: cypress_16
+say JG1
+say JPS15
+wait 24
+tap A
+idle 5
+snap cypress_16_tee
+hold B
+wait 4
+snap cypress_16_whole_hole
+release
+wait 2
+say C
+wait 65
+snap cypress_16_flight
+idle 5
+snap cypress_16_landing
+tap SELECT
+wait 4
+snap cypress_16_strategy
+tap SELECT
+
+# Detailed geometry: st_andrews_7_shared_green
+say JG2
+say JPS6
+wait 24
+tap A
+idle 5
+snap st_andrews_7_shared_green_tee
+hold B
+wait 4
+snap st_andrews_7_shared_green_whole_hole
+release
+wait 2
+say C
+wait 65
+snap st_andrews_7_shared_green_flight
+idle 5
+snap st_andrews_7_shared_green_landing
+tap SELECT
+wait 4
+snap st_andrews_7_shared_green_strategy
+tap SELECT
+
+# Detailed geometry: turnberry_7_dense
+say JG17
+say JPS6
+wait 24
+tap A
+idle 5
+snap turnberry_7_dense_tee
+hold B
+wait 4
+snap turnberry_7_dense_whole_hole
+release
+wait 2
+say C
+wait 65
+snap turnberry_7_dense_flight
+idle 5
+snap turnberry_7_dense_landing
+tap SELECT
+wait 4
+snap turnberry_7_dense_strategy
+tap SELECT

@@ -1,0 +1,33 @@
+# A human curling throw: curl, aim, charge, sweep by mashing A.
+say JP2
+wait 40
+tap A
+wait 20
+tap B+UP
+tap B+UP
+hold LEFT
+wait 20
+release
+snap h_aim
+hold A
+wait 75
+snap h_charge
+release
+wait 60
+tap A 2
+tap A 2
+tap A 2
+tap A 2
+tap A 2
+snap h_sweep
+tap A 2
+tap A 2
+tap A 2
+tap A 2
+wait 60
+snap h_roll
+idle 10
+snap h_after
+say JV
+wait 2
+snap h_after_top

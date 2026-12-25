@@ -1,0 +1,51 @@
+# The sizzle pass: first-time prompts, a cup's rainbow pop mid-life, the
+# meter's lock pop, a minor rim pop, a short miss (SHORT!), FIRST CUP!.
+say JP0
+wait 40
+tap A
+wait 30
+snap s_aim
+tap A
+wait 40
+snap s_power
+wait 22
+snap s_power2
+tap A
+wait 2
+snap s_lock
+wait 30
+snap s_arc
+say X 0 60 128
+wait 100
+snap s_short
+idle 40
+say C 255
+wait 5
+snap s_cup00
+wait 5
+snap s_cup01
+wait 5
+snap s_cup02
+wait 5
+snap s_cup03
+wait 5
+snap s_cup04
+wait 5
+snap s_cup05
+wait 5
+snap s_cup06
+wait 5
+snap s_cup07
+wait 5
+snap s_cup08
+wait 5
+snap s_cup09
+wait 5
+snap s_cup10
+wait 5
+snap s_cup11
+wait 5
+snap s_cup12
+wait 5
+snap s_cup13
+idle 30

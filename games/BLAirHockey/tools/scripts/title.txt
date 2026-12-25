@@ -1,0 +1,25 @@
+# The title at twelve moments, a goal among them: `chgame run tools/scripts/title.txt out/title`.
+wait 1
+snap t1
+wait 60
+snap t61
+wait 90
+snap t151
+wait 90
+snap t241
+wait 90
+snap t331
+wait 95
+snap t426
+wait 10
+snap t436
+wait 14
+snap t450
+wait 30
+snap t480
+wait 150
+snap t630
+wait 170
+snap t800
+wait 300
+snap t1100

@@ -1,0 +1,49 @@
+# Title, table art and controls, then a launch and a first ramp with buttons.
+wait 30
+snap title
+tap A
+wait 10
+snap high_seas
+tap START
+wait 10
+snap options
+tap B
+say I8
+wait 12
+snap redline
+tap A
+wait 16
+snap ready
+hold DOWN
+wait 64
+release
+wait 1
+hold B+RIGHT
+wait 44
+snap arch
+wait 376
+snap catch
+release
+wait 27
+hold B+RIGHT
+wait 50
+snap ramp
+release
+tap START
+wait 6
+snap pause
+say JO
+wait 50
+snap result
+say JE
+wait 12
+snap initials
+# the card pulled out, and put back
+say JM
+wait 4
+say z1
+wait 20
+snap no_card
+say z0
+tap A
+wait 30

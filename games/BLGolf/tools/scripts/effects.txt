@@ -1,0 +1,51 @@
+# 3D effect candidates (simulator only, E <mask>): 1 shot tracer, 2 horizon
+# haze, 4 wind streaks. A drive on Pebble Beach 1, then an approach on 7 that
+# brings in the green camera; each mask snapped at the same moments.
+wait 30
+say JG14
+say JPS0
+wait 250
+say E 1
+say JV
+wait 30
+say C
+wait 100
+say E 0
+wait 1
+snap d0_none
+say E 1
+wait 1
+snap d1_tracer
+say E 2
+wait 1
+snap d2_haze
+say E 4
+wait 1
+snap d4_wind
+say E 7
+wait 1
+snap d7_all
+say E 1
+say JPS6
+wait 250
+say JV
+wait 30
+say C 120
+rec start 3
+wait 240
+rec stop a_tracer_approach
+say E 0
+wait 1
+snap a0_none
+say E 1
+wait 1
+snap a1_tracer
+say E 2
+wait 1
+snap a2_haze
+say E 4
+wait 1
+snap a4_wind
+say E 7
+wait 1
+snap a7_all

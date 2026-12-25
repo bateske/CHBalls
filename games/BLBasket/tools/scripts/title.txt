@@ -1,0 +1,25 @@
+# The title: the game playing itself, a dozen moments of the loop.
+wait 2
+snap t00
+wait 60
+snap t01
+wait 60
+snap t02
+wait 60
+snap t03
+wait 60
+snap t04
+wait 60
+snap t05
+wait 60
+snap t06
+wait 60
+snap t07
+wait 60
+snap t08
+wait 60
+snap t09
+wait 60
+snap t10
+wait 60
+snap t11

@@ -1,0 +1,31 @@
+# A turbo drive and dunk from the top of the key (debug J D sets it up).
+wait 20
+tap A
+tap A
+wait 30
+until 2 10
+say J D
+wait 2
+snap d0
+tap RIGHT 2
+hold RIGHT
+wait 10
+snap d1_turbo
+wait 8
+hold RIGHT+A
+wait 2
+snap d2_takeoff
+hold RIGHT
+wait 8
+snap d3_fly
+wait 8
+snap d4_fly
+wait 8
+snap d5_rim
+wait 6
+snap d6_hang
+release
+wait 12
+snap d7_after
+wait 40
+snap d8_inbound

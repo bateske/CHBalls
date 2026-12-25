@@ -1,0 +1,17 @@
+say JP7
+wait 10
+say A 0 0 143
+wait 62
+snap r1
+wait 6
+snap r2
+wait 6
+snap r3
+wait 6
+snap r4
+wait 12
+snap r5
+wait 12
+snap r6
+wait 20
+snap r7

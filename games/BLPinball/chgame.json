@@ -1,0 +1,40 @@
+{
+  "id": "silver-circuit",
+  "title": "SILVER CIRCUIT",
+  "author": "bateske",
+  "genre": "Arcade",
+  "description": "Pinball on 19 illustrated tables. Complete both goals and shoot the flashing scoop for multiball.",
+  "sdcard": "sdcard",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {
+      "control": "LEFT",
+      "action": "Left flipper"
+    },
+    {
+      "control": "B",
+      "action": "Left flipper"
+    },
+    {
+      "control": "RIGHT",
+      "action": "Right flipper"
+    },
+    {
+      "control": "A",
+      "action": "Right flipper; hold and release to plunge"
+    },
+    {
+      "control": "DOWN",
+      "action": "Hold and release to plunge"
+    },
+    {
+      "control": "UP",
+      "action": "Nudge; combine with LEFT or RIGHT for direction"
+    },
+    {
+      "control": "START",
+      "action": "Pause"
+    }
+  ],
+  "url": "https://github.com/bateske/CHBalls"
+}

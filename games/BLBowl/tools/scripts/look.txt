@@ -1,0 +1,81 @@
+# Every screen once: title, menu, versus, the lane in both views, a roll,
+# the pin cam, a result, the scoresheet, a split picked, the final result.
+wait 30
+snap title
+tap A
+wait 10
+snap menu
+say JP0
+wait 30
+snap versus
+tap A
+wait 30
+snap stance3d
+tap A
+wait 5
+snap aim3d
+tap SELECT
+wait 5
+snap aimtop
+tap A
+wait 30
+snap powertop
+tap SELECT
+say A 180 16284 210 2
+wait 40
+snap roll3d
+wait 60
+snap near3d
+wait 25
+snap impact3d
+wait 30
+snap pins3d
+wait 60
+snap result3d
+idle 1
+tap SELECT
+say A 180 16284 210 2
+wait 60
+snap rolltop
+tap START
+wait 2
+snap pauseroll
+tap B
+wait 50
+snap impacttop
+wait 40
+snap resulttop
+idle 1
+snap ai
+tap START
+wait 2
+tap DOWN
+tap DOWN
+snap pause
+tap A
+wait 5
+snap scores
+tap A
+wait 2
+tap B
+wait 5
+tap SELECT
+wait 2
+say R 576
+wait 5
+snap split3d
+say A -150 16049 190 0
+wait 125
+snap slow1
+wait 20
+snap slow2
+wait 20
+snap slow3
+wait 30
+snap slow4
+wait 60
+snap split3dresult
+say JP1
+game
+wait 60
+snap over

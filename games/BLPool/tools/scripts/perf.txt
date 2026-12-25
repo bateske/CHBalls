@@ -1,0 +1,24 @@
+# Estimated device render times of the heavy views.
+cal
+wait 30
+perf title
+wait 125
+perf title_rack
+wait 60
+perf title_break
+say JP0
+wait 60
+tap A
+wait 20
+tap A
+wait 40
+perf aim3d
+tap SELECT
+wait 30
+perf aimtop
+say A 0 255
+wait 40
+perf breaktop
+tap SELECT
+wait 40
+perf roll3d

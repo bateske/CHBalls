@@ -1,0 +1,157 @@
+# The drift (the trims-and-the-ball spec, step d):
+#   chgame run tools/scripts/drift.txt out/drift
+# `state` prints the H line: ... act(carrier) sound charge boost speed/8
+# (the sound: 29 CHARGE, the ting at charge 24; 39 LAUNCH, the boost's whoosh).
+# On a kickoff the returner runs UP the screen: the view turned (step c), the
+# kicking team attacks down it. (Before step c the pad was the mirror: DOWN,
+# DOWN+RIGHT ...; the same plays, tick for tick.)
+#
+# 1. A kick return (J K0), the cutback: he fields it, runs UP to speed, then
+#    swings out, the pad rolled UP+LEFT, LEFT, DOWN+LEFT 10 ticks each:
+#    the screech (sound 32, every 8 ticks) and green clods off both shoes
+#    thrown far out to the sides, falling behind him, cartoon style (AQUA
+#    and SURF_LT; the newest flash white), the braced pose; at charge 24 the
+#    ting, a rainbow puff at his feet, the clods rainbow and the
+#    pose judders; then the pad snapped back UP+LEFT (the cutback): the
+#    boost fires along the new line (the whoosh, a rainbow burst) and his
+#    trail runs rainbow while it lasts.
+say JK0
+wait 190
+state a_caught
+hold UP
+wait 24
+snap a_run
+hold UP+LEFT
+step 6
+snap b_green
+step 4
+hold LEFT
+step 6
+snap c_green2
+state c_green2
+step 4
+hold DOWN+LEFT
+step 4
+state d_charge
+snap d_charge
+step 4
+snap e_ting
+state e_ting
+step 2
+snap f_rainbow
+state f_rainbow
+hold UP+LEFT
+step 1
+state g_cutback
+snap g_cutback
+step 3
+snap h_burst
+step 8
+snap i_boost
+state i_boost
+hold UP
+step 12
+snap j_boost2
+release
+#
+# 2. The rolled U-turn (J K0): from the run UP the pad rolls a step every
+#    10 ticks, UP+LEFT, LEFT, DOWN+LEFT, DOWN, and holds DOWN: a long green then
+#    rainbow arc (the charge to 40-odd), lining up fires it: the boost back up
+#    the field (down the turned screen) at about 123 % of top, the rainbow trail.
+say JK0
+wait 190
+hold UP
+wait 24
+hold UP+LEFT
+step 10
+hold LEFT
+step 10
+hold DOWN+LEFT
+step 10
+snap k_uturn
+state k_uturn
+hold DOWN
+step 6
+snap l_uturn2
+state l_uturn2
+step 6
+snap m_uturn3
+state m_uturn3
+step 6
+snap n_uturn4
+state n_uturn4
+step 10
+snap o_uturn5
+state o_uturn5
+release
+#
+# 3. A CPU carrier's green on a hard cut (J K1, a short kick: the CPU
+#    returns it): as the coverage closes he cuts (runner()), sliding across
+#    the way he wants to go at speed: green at his shoes, the braced pose.
+say JK1
+wait 12
+tap A
+wait 262
+snap p_cpu_cut
+step 4
+snap q_cpu_cut2
+step 4
+snap r_cpu_cut3
+#
+# 4. On defense (J D, RUSH): the CPU's QB plants at the end of his drop
+#    and turns: a puff of green at his feet as his run turns (step a: the
+#    green is a skid, so braking alone no longer throws any).
+say JD
+wait 20
+tap RIGHT
+tap RIGHT
+wait 4
+tap A
+wait 136
+snap s_cpu_plant
+step 4
+snap t_cpu_plant2
+#
+# 5. The green is a skid (step a): a QB run (J O) tapped every 10 straight up
+#    the field: the sizzle builds (dots, gold), no green; then the pad pulled
+#    straight back (braking along his line): he slows, still no green.
+say JO
+wait 20
+tap A
+wait 60
+tap A
+wait 16
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+snap u_tapped
+state u_tapped
+hold DOWN
+step 6
+snap v_brake
+state v_brake
+step 8
+snap w_brake2
+state w_brake2
+release

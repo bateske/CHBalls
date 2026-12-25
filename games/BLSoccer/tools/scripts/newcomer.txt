@@ -1,0 +1,25 @@
+# A first-time player: A through the screens, then run right and press A.
+wait 10
+snap n01_title
+tap A
+snap n02_menu
+tap A
+wait 10
+tap A
+wait 2
+snap n03_ready
+tap A
+wait 8
+snap n04_tip
+hold RIGHT
+wait 24
+snap n05_run
+tap RIGHT+A
+wait 2
+snap n06_shot
+wait 10
+snap n07_flight
+wait 30
+snap n08_after
+wait 60
+snap n09_later

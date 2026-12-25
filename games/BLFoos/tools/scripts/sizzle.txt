@@ -1,0 +1,56 @@
+# The sizzle pass: first-time prompts, the "A!" cue, a minor pop, the slow-motion
+# trail and the goal's rainbow mid-life.
+say JP5
+wait 20
+tap A
+wait 30
+snap prompt
+say B 540 320 20000 20000
+wait 20
+snap cue
+tap A
+wait 3
+snap kick1
+wait 2
+snap kick2
+wait 2
+snap kick3
+wait 3
+snap kick4
+wait 30
+snap afterkick
+say B 930 228 27000 19900
+wait 6
+snap shot1
+wait 8
+snap shot2
+untilgoal 0
+snap goal0
+wait 4
+snap goal4
+wait 8
+snap goal12
+wait 14
+snap goal26
+wait 200
+tap UP
+say B 540 320 20000 20000
+wait 20
+tap A
+wait 40
+say B 540 320 20000 20000
+wait 20
+tap A
+wait 30
+snap holdhint
+say B 540 320 20000 20000
+wait 20
+hold A
+wait 16
+snap wound
+release
+wait 30
+snap learned
+say W 1
+untilover 30
+snap over

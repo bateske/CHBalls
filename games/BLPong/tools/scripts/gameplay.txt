@@ -1,0 +1,25 @@
+# The README's one picture (docs/gameplay.gif): the title, the versus card,
+# a REMIX rally in the arena cam (your paddle played by the AI), a power-up,
+# then the strategy view. `chgame gif` runs this and joins the clips.
+wait 40
+rec start 3
+wait 115
+rec stop 01_title
+say JP13
+rec start 3
+wait 70
+rec stop 02_versus
+tap A
+wait 5
+say C 235
+rec start 2
+wait 240
+rec stop 03_arena
+say U 1
+rec start 2
+wait 180
+rec stop 04_power
+tap SELECT
+rec start 2
+wait 200
+rec stop 05_top

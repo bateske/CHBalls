@@ -1,0 +1,48 @@
+# The goalie's roll (the ball just behind him: A rolls the rod over the top
+# and clears it) and the lift (your own hard ball goes under your men in
+# front of it), in the strategy view, then the roll in the broadcast view.
+say JP5
+wait 30
+tap A
+wait 70
+tap SELECT
+say B 40 320 20000 20000
+say R 0 320
+wait 2
+snap r0
+tap A 2
+wait 8
+snap r1
+wait 8
+snap r2
+wait 6
+snap r3
+wait 20
+snap r4
+say B 110 320 20000 20000
+say R 0 320
+say R 1 435
+say R 2 320
+say R 3 320
+wait 2
+snap l0
+hold A
+wait 14
+release
+wait 6
+snap l1
+wait 8
+snap l2
+wait 8
+snap l3
+tap SELECT
+say B 40 320 20000 20000
+say R 0 320
+wait 2
+tap A 2
+wait 16
+snap v1
+wait 6
+snap v2
+wait 10
+snap v3

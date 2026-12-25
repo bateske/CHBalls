@@ -1,0 +1,25 @@
+cal
+wait 30
+perf title
+say JG14
+say JPS6
+wait 90
+perf flyover
+wait 160
+perf overhead
+hold LEFT
+wait 20
+release
+perf targeting
+tap A 1
+wait 6
+perf dither
+wait 50
+perf swing3d
+tap B 1
+wait 30
+say I 40
+wait 30
+tap A 1
+wait 55
+perf putt3d

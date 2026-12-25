@@ -1,0 +1,25 @@
+# A whole solo game, the human's balls rolled by the AI, to the result.
+say JP7
+wait 10
+say C
+idle 2
+say C
+idle 2
+say C
+idle 2
+say C
+idle 2
+say C
+idle 2
+say C
+idle 2
+say C
+idle 2
+say C
+idle 2
+snap ball8
+say C
+idle 30
+snap over1
+wait 90
+snap over2

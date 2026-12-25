@@ -1,0 +1,97 @@
+# The touchdown, frame by frame: a soft one (the roll and the spike), then
+# a slam into the wall past the end zone (BLAMMO, the sound). Every frame
+# from td_glide on has the end zone in view (step d of the tweaks after
+# the zoom pass): the team's name once, huge (50 px tall, nearly the zone's width),
+# dithered NIGHT on the fill, no shadow, the checker riding the turf; the
+# goalpost on the end line with its post (base to crossbar) and three passes
+# for depth (an ink shadow, the orange side, the gold face). No run into the
+# post: that collision was not built (the flash).
+#   chgame run tools/scripts/td.txt out/td
+# `state` prints the H line: ... after ... act(carrier) sound ... speed/8
+# (the sound: 23 TD, 33 BLAMMO, 18 LAND).
+cal
+# 1. Soft. `J G`: first and goal at their 3; a QB run (the third call). A
+# step left round the rush, one tap to get going, then UP alone: about 570
+# at the line (top speed).
+say JG
+wait 20
+tap LEFT
+tap LEFT
+tap RIGHT
+tap RIGHT
+tap A
+wait 60
+tap A
+wait 10
+hold UP+LEFT
+wait 8
+hold UP+B
+step 1
+hold UP
+step 50
+# over the line: the lines glow gold, he glides on at half speed (S0); the
+# name's blocks in the dither, the goalpost's post and shading up top
+snap td_glide
+state td_glide
+release
+step 40
+# S23: TOUCHDOWN! low; he still rolls on through the end zone (no spike yet)
+snap td_roll
+state td_roll
+step 48
+# about S71: he has stopped, about 5 yd deep: the spike where he stops, the shake
+snap td_spike
+state td_spike
+step 6
+snap td_bounce
+step 12
+snap td_rest
+# 2. The slam. `J G` again, the QB run straight up, and `Z` (the debug hook:
+# the carrier's vy to 1,800, a tapped breakaway's speed) two ticks after the snap.
+say JG
+wait 20
+tap LEFT
+tap LEFT
+tap RIGHT
+tap RIGHT
+tap A
+wait 60
+tap A
+wait 10
+hold UP
+step 2
+say Z
+step 17
+# over the line at about 1,560, the half-speed glide
+snap slam_cross
+state slam_cross
+release
+step 40
+# S22: the camera rides him on toward the wall (in view up top; TOUCHDOWN! comes next tick)
+snap slam_roll
+state slam_roll
+step 26
+perf before
+step 1
+# S49: into the wall at about 780: BLAMMO. A 6-tick freeze on the smash
+# frames (the field inverted, then a silhouette), a gold star at the wall, the
+# shake, the wall strobing, rainbow and a fountain at him; TOUCHDOWN! keeps the
+# banner (it pops in over the end zone), TOUCHDOWN! stays low at 2x
+snap slam_hit
+state slam_hit
+step 4
+snap slam_shake
+step 12
+# the bounce off the wall, head over heels
+snap slam_tumble
+state slam_tumble
+step 13
+perf blammo
+step 17
+# he lies where he lands (no spike); RESULT held through the slam's 60 ticks
+snap slam_lie
+state slam_lie
+step 18
+# the try
+snap slam_pat
+state slam_pat

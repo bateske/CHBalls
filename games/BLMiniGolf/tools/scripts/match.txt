@@ -1,0 +1,13 @@
+# A whole round against CHIP, the human's putts played by the computer (debug C).
+say JP2
+wait 10
+tap A
+wait 20
+say C
+idle 5
+snap m01
+say C
+idle 5
+snap m02
+round 60
+snap over

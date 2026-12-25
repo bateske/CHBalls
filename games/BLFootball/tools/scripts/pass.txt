@@ -1,0 +1,120 @@
+# The pass, made cinematic (zoom s2; the arcs, step b):
+#   chgame run tools/scripts/pass.txt out/pass
+# `J O`: first down at the 30; PASS (the first call).
+say JO
+wait 10
+tap LEFT
+wait 4
+tap LEFT
+wait 4
+tap A
+wait 60
+tap A
+wait 30
+# the read: the chosen man glows gold and strobes white, the big arrow over
+# him, and the aim arc from the passer's hands: the throw's parabola, lifted
+# as the ball would fly, its dots marching, bigger and white near the top,
+# small and orange at the ends, its shadow dotted on the turf under it; the
+# others' keys in chrome (the back as the pick, close to the passer: drawn
+# over him, the arrow at his side and no line); at the bottom, over the
+# sack clock (a bar along the edge, no strip and no words), the D-pad with
+# its DOWN key flashing white and chrome (the back is a pick too)
+snap pass_read
+step 1
+snap pass_read_march
+wait 14
+snap pass_read2
+# (the auto-pick has gone to the back, the open man: DOWN already gold);
+# LEFT takes the left receiver, the DOWN key flashing again
+tap LEFT
+wait 6
+snap pass_read3
+wait 8
+snap pass_read4
+# DOWN: the back is the pick; the D-pad's DOWN key goes solid gold
+tap DOWN
+wait 6
+snap pass_back
+wait 10
+snap pass_back2
+# RIGHT: all of it jumps to the right receiver (a longer throw: a taller arc)
+tap RIGHT
+wait 10
+snap pass_switch
+step 2
+snap pass_switch2
+tap A
+# The throw (its whirr, no word); the ball growing to its peak and shrinking,
+# its trail along the arc: thick and white hot near the top, thin and dimmer
+# toward the ends, plum down its tail; its shadow dotted on the turf. From
+# twice its size (near the top, nearest us) it is the big ball (laces and
+# stitches), its spiral flipping it: pass_air2 to air4
+step 3
+snap pass_toss
+step 6
+snap pass_air1
+step 6
+snap pass_air2
+step 6
+snap pass_air3
+step 6
+snap pass_air4
+step 6
+snap pass_air5
+step 6
+snap pass_air6
+step 6
+snap pass_air7
+# the last 10 ticks at half speed (from about S47): two frames 2 ticks
+# apart, one play tick apart; then the catch
+step 6
+snap pass_slow1
+step 2
+snap pass_slow2
+step 12
+snap pass_catch
+step 2
+snap pass_catch2
+step 4
+snap pass_catch3
+step 30
+snap pass_end
+# A throw across the field (the left receiver): the arc bows up the screen,
+# the aim's and then the ball's
+say JO
+wait 10
+tap LEFT
+wait 4
+tap LEFT
+wait 4
+tap A
+wait 60
+tap A
+wait 30
+tap LEFT
+wait 6
+snap cross_read
+tap A
+step 4
+snap cross_air1
+step 4
+snap cross_air2
+step 4
+snap cross_air3
+step 4
+snap cross_air4
+step 4
+snap cross_air5
+# A kick (J K1: your kickoff): the bigger ball and its trail; high, the big
+# ball tumbling (square on, end on)
+say JK1
+wait 20
+tap A
+wait 30
+tap A
+wait 30
+snap kick_air1
+wait 10
+snap kick_air2
+wait 10
+snap kick_air3

@@ -1,0 +1,39 @@
+wait 20
+snap title
+tap A
+snap menu
+tap A
+wait 30
+snap versus
+until 2 10
+snap ready_iso
+tap SELECT
+snap ready_top
+say C 1
+wait 150
+snap play_top
+tap SELECT
+wait 80
+snap play_iso
+tap START
+snap pause
+tap START
+# The rival's half: pitching, then a ball in play.
+say J O
+wait 235
+snap third_out
+say C 0
+wait 130
+snap pitching
+tap A
+wait 70
+snap fielding
+say C 1
+until 4 90
+snap result
+say J R12
+wait 40
+snap result_close
+say J R22
+wait 40
+snap result_draw

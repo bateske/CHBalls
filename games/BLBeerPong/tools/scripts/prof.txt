@@ -1,0 +1,21 @@
+# Profile slots of the 3D view: 0 hall, 1 table, 2 cups and ball, 3 marker,
+# 4 pops, 5 the title's lettering. The title, aiming, a throw, a rattle.
+wait 200
+prof
+wait 300
+prof
+say JP0
+wait 30
+tap A
+wait 10
+prof
+wait 40
+prof
+say X 0 162 150
+wait 60
+prof
+idle 30
+prof
+say X 35 215 140
+wait 60
+prof

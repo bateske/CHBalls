@@ -1,0 +1,27 @@
+# The overhead reticle: the glide out from the ball after the flyover, the
+# dashes turning, distance up to its stop (the HOT flash), and a turn.
+wait 30
+say JG14
+say JPS0
+wait 200
+rec start 2
+wait 60
+rec stop r_glide
+snap r01_settled
+hold UP
+wait 90
+snap r02_far
+wait 30
+snap r03_stop
+release
+hold DOWN
+wait 40
+release
+hold LEFT
+wait 25
+release
+wait 12
+snap r04_turned
+tap B
+wait 12
+snap r05_club

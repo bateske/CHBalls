@@ -1,0 +1,295 @@
+# The dive duel, the hit, the flight and the pile, frame by frame (DESIGN spec 7.2):
+#   chgame run tools/scripts/hits.txt out/hits
+# `state` prints the H line: ... tick tier after(S) layers whistleS act(carrier) sound
+#   charge boost speed/8, then (debug) the victim's act z x y gx gy in px (g: where he
+#   comes to rest) and the hitter's act (9: he rides him), your man's x y, the carrier's.
+#
+# 1. On offense: a defender winds up on your QB (Y), his aim locks, he dives
+#    and misses.
+say JO
+wait 20
+tap A
+wait 60
+tap A
+wait 30
+say Y
+step 5
+# (a) his wind-up, tick 5: the LOAD pose, the "!" over him
+snap a_set5
+step 10
+# (b) the lock: he strobes white, the B button over your QB with its ring
+#     closing; LOCK (16) is the last sound
+snap b_lock
+state b_lock
+step 2
+snap b_lock2
+step 9
+# (c) air tick 6: his body lifted off his shadow
+snap c_air6
+step 6
+snap c_air12
+step 14
+# (k) the miss: on the turf, the DOWN pose
+snap k_whiff
+state k_whiff
+#
+# 2. The perfect juke: B on the tick after the lock. ANKLES, a 3-tick freeze,
+#    then 16 ticks at half speed.
+say JO
+wait 20
+tap A
+wait 60
+tap A
+wait 30
+say Y
+step 15
+tap B 1
+step 3
+# (j) ANKLES (the sound, 17): the burst, the slow motion
+snap j_ankles
+state j_ankles
+step 6
+snap j_ankles2
+#
+# 3. Your perfect dive at the gold triangle: on defense (J D), CLOSE (the
+#    first card) against the QB run; your linebacker runs his job and you tap
+#    B every 8 ticks to close (he is heavy: without the taps he never gets
+#    inside the band); the triangle strobes white with its "A" (1 to 2.2 yd);
+#    A: the PERFECT crash and chime, half speed, he flies about 26 px (two sprites), the thump
+#    (S21), the hop, at rest by S36, and the pile lands on his rest point (S38-41).
+say JD
+wait 25
+tap LEFT
+wait 2
+tap LEFT
+wait 2
+tap A
+release
+step 100
+hold B
+step 1
+release
+step 7
+hold B
+step 1
+release
+step 7
+hold B
+step 1
+release
+step 7
+hold B
+step 1
+release
+step 7
+hold B
+step 1
+release
+step 7
+hold B
+step 1
+release
+step 3
+# (p) the band: the triangle white, the gold A over it
+snap p_band
+hold A
+step 1
+release
+step 4
+snap p_contact
+state p_contact
+step 20
+# (p) the flight at half speed: the arc, the turns
+snap p_air
+state p_air
+step 16
+snap p_peak
+state p_peak
+step 14
+# (p) S21: the thump on a lying quarter
+snap p_land
+state p_land
+step 4
+# (p) S23: the hop
+snap p_hop
+state p_hop
+step 15
+# (p) S33: skidding onto his rest point; the piler loads up 2.5 yd out
+snap p_rest
+state p_rest
+step 8
+# (p) S41: the pile on the rest point
+snap p_pile
+state p_pile
+#
+# 4. The head-on crush: on defense your dive with a crush forced (I 3), the
+#    hit's beats, then the flight: he flies off the knock (no friction in the
+#    air), turns head over heels a quarter every 3 ticks up a 6 px arc, lands
+#    on a lying quarter (the thump, LAND, a groove), hops once (6 ticks, a
+#    quarter of the lift, two more quarter turns) and skids to his rest point
+#    about 27 px on: the camera aims there from contact. The crusher goes down
+#    where they met. He flew away from the tacklers: no pile; the whistle
+#    waits for the landing (S28). It is your dive (A as he comes into range),
+#    so the CRUSH sound (10) and the smash frame. (Re-cut in step w: the old
+#    three early A taps were out of range, and a CPU teammate made the hit.)
+say JD
+wait 20
+tap A
+wait 130
+say I3
+step 10
+hold A
+step 1
+release
+step 6
+state d_contact
+# (d) contact, R0: the smash frame (ink field, white figures), the spark's star
+snap d_contact
+step 2
+# (e) the hitstop, R2: the victim white and shivering, the spark's ring of dots
+snap e_hitstop
+step 11
+# (f) S5: off the turf, a quarter turned, over his shadow
+snap f_rise
+state f_rise
+step 6
+# (f) S11: the top of the arc, upside down
+snap f_peak
+state f_peak
+step 6
+# (f) S17: coming down
+snap f_fall
+state f_fall
+step 4
+# (g) S21: the thump: lying, the dust ring, the groove under him
+snap g_land
+state g_land
+step 3
+# (g) S24: the hop
+snap g_hop
+state g_hop
+step 4
+# (g) S28: at rest on his rest point, the whistle; the camera on him
+snap g_rest
+state g_rest
+step 13
+snap g_after
+state g_after
+#
+# 5. The late hit: on offense, a QB run (the third call) wrapped up (I 1)
+#    head on (he flies back about a sprite, tumbling). Nobody else piles on,
+#    so the whistle goes once he lands (S25); the last man (one time in two:
+#    the rng's low bit) means it anyway: he runs to the rest point and lands
+#    after the whistle (S38): the LATE sound (35), no words. (Re-cut in step
+#    w: the snap waits 18 ticks, not 16, for a late man.)
+say JO
+wait 20
+tap LEFT
+tap LEFT
+tap RIGHT
+tap RIGHT
+tap A
+wait 60
+tap A
+wait 18
+say I1
+hold UP
+wait 100
+release
+wait 20
+# (i) he dives in after the whistle
+snap i_late_air
+state i_late_air
+wait 8
+# (i) the late hit (LATE, 35: the buzzer; a big camera nod), one layer on you
+snap i_late
+state i_late
+#
+# 6. A wrap from behind (I 1): your QB rolls up and left, then turns and runs
+#    back down the field; a pursuer dives on him from behind at a low closing
+#    speed: a short flight (about 3 px, no hop), the tackler glued on his back
+#    (the hitter's act 9) until he lies (S17); the turf scuffed under them.
+#    (Re-cut in step w: the old up-and-cut-left run had become a head-on wrap.)
+say JO
+wait 20
+tap LEFT
+tap LEFT
+tap RIGHT
+tap RIGHT
+tap A
+wait 60
+tap A
+wait 40
+say I1
+hold UP+LEFT
+wait 20
+hold DOWN
+wait 60
+release
+step 7
+# (w) contact (the hitstop): the tackler on his back
+snap w_contact
+state w_contact
+step 9
+# (w) S6: the rider on his back, both just off the turf
+snap w_ride
+state w_ride
+step 7
+# (w) S13: still glued, coming down
+snap w_hop
+state w_hop
+step 4
+# (w) S17: down together
+snap w_down
+state w_down
+#
+# 7. A sack: your QB holds it (the first call, PASS) and the rush gets him:
+#    he flies back (away from the rush, the knock straight down the field),
+#    not into the stands.
+say JO
+wait 20
+tap LEFT
+tap LEFT
+tap A
+wait 60
+tap A
+wait 115
+snap s_contact
+state s_contact
+step 18
+snap s_air
+state s_air
+step 50
+snap s_rest
+state s_rest
+#
+# 8. A flight near a sideline: your QB runs to the left sideline and is
+#    crushed (I 3, the CRUSH sound) toward it: he flies over the line (rest
+#    point a few px past it) and stops on the track (the engine clamps a body 3 yd
+#    past the line), on screen. (Re-cut in step w: the contact had moved 22
+#    ticks earlier and 3 yd inside the line.)
+say JO
+wait 20
+tap LEFT
+tap LEFT
+tap RIGHT
+tap RIGHT
+tap A
+wait 60
+tap A
+wait 16
+say I3
+hold UP+LEFT
+wait 10
+hold LEFT
+wait 166
+release
+step 7
+snap t_contact
+state t_contact
+step 17
+snap t_air
+state t_air
+step 20
+snap t_rest
+state t_rest

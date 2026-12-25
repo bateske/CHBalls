@@ -1,0 +1,16 @@
+# The render's profile slots (`chgame run -D CHGAME_PROFILE=1 tools/scripts/prof.txt out/prof`):
+# the title, the cue cam aiming, the break rolling.
+wait 100
+prof
+say JP0
+wait 30
+tap A
+wait 20
+tap A
+wait 40
+prof
+wait 30
+prof
+say A 0 255
+wait 60
+prof

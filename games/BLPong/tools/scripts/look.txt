@@ -1,0 +1,50 @@
+# Every screen once: title, menu, versus, both views, a rally, a power-up, the result.
+wait 30
+snap title
+wait 606
+snap title_near
+wait 120
+snap title_hit
+tap A
+wait 10
+snap menu
+tap UP
+tap UP
+tap UP
+wait 4
+snap menu_rival
+# PLAY! stores the settings while the frame before may still be going out
+tap A
+wait 4
+tap A
+wait 30
+say JP13
+wait 60
+snap versus
+tap A
+wait 20
+snap serve3d
+tap A
+wait 40
+snap rally3d
+tap SELECT
+wait 30
+snap rallytop
+say C 230
+untilpoint 20
+snap pointtop
+say U 1
+wait 200
+snap multitop
+tap SELECT
+wait 10
+snap multi3d
+say Z 10 9
+untilpoint 10
+snap point3d
+tap START
+wait 4
+snap pause
+tap START
+untilover 60
+snap over

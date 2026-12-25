@@ -1,0 +1,697 @@
+{
+  "atlas": "atlas.png",
+  "preview": "sprite-sheet.png",
+  "cell_size": [
+    32,
+    32
+  ],
+  "palette_rgb444": [
+    "000",
+    "fff",
+    "034",
+    "077",
+    "3cb",
+    "bbe",
+    "f37",
+    "625",
+    "fd2",
+    "f81",
+    "95f",
+    "213",
+    "fb8",
+    "3fc",
+    "95f",
+    "fd2"
+  ],
+  "transparent_index": 15,
+  "assets": [
+    {
+      "name": "STAND",
+      "symbol": "P_STAND",
+      "source": "games/BLDodge/Art.cpp",
+      "rect": [
+        0,
+        0,
+        13,
+        18
+      ],
+      "source_shared_by": [
+        "BLBasket",
+        "BLSoccer",
+        "BLFootball",
+        "BLBaseball",
+        "BLDodge"
+      ],
+      "used_by": [
+        "BLBasket",
+        "BLSoccer",
+        "BLFootball",
+        "BLBaseball",
+        "BLDodge"
+      ]
+    },
+    {
+      "name": "RUN1",
+      "symbol": "P_RUN1",
+      "source": "games/BLDodge/Art.cpp",
+      "rect": [
+        32,
+        0,
+        13,
+        18
+      ],
+      "source_shared_by": [
+        "BLBasket",
+        "BLSoccer",
+        "BLFootball",
+        "BLBaseball",
+        "BLDodge"
+      ],
+      "used_by": [
+        "BLBasket",
+        "BLSoccer",
+        "BLFootball",
+        "BLBaseball",
+        "BLDodge"
+      ]
+    },
+    {
+      "name": "RUN2",
+      "symbol": "P_RUN2",
+      "source": "games/BLDodge/Art.cpp",
+      "rect": [
+        64,
+        0,
+        13,
+        18
+      ],
+      "source_shared_by": [
+        "BLBasket",
+        "BLSoccer",
+        "BLFootball",
+        "BLBaseball",
+        "BLDodge"
+      ],
+      "used_by": [
+        "BLBasket",
+        "BLSoccer",
+        "BLFootball",
+        "BLBaseball",
+        "BLDodge"
+      ]
+    },
+    {
+      "name": "WIND",
+      "symbol": "P_WIND",
+      "source": "games/BLDodge/Art.cpp",
+      "rect": [
+        96,
+        0,
+        13,
+        18
+      ],
+      "source_shared_by": [
+        "BLBasket",
+        "BLSoccer",
+        "BLFootball",
+        "BLBaseball",
+        "BLDodge"
+      ],
+      "used_by": [
+        "BLBasket",
+        "BLSoccer",
+        "BLDodge"
+      ]
+    },
+    {
+      "name": "THROW",
+      "symbol": "P_THROW",
+      "source": "games/BLDodge/Art.cpp",
+      "rect": [
+        128,
+        0,
+        13,
+        18
+      ],
+      "source_shared_by": [
+        "BLBasket",
+        "BLSoccer",
+        "BLFootball",
+        "BLBaseball",
+        "BLDodge"
+      ],
+      "used_by": [
+        "BLBasket",
+        "BLSoccer",
+        "BLFootball",
+        "BLBaseball",
+        "BLDodge"
+      ]
+    },
+    {
+      "name": "CATCH",
+      "symbol": "P_CATCH",
+      "source": "games/BLDodge/Art.cpp",
+      "rect": [
+        160,
+        0,
+        13,
+        18
+      ],
+      "source_shared_by": [
+        "BLBasket",
+        "BLSoccer",
+        "BLFootball",
+        "BLBaseball",
+        "BLDodge"
+      ],
+      "used_by": [
+        "BLBasket",
+        "BLSoccer",
+        "BLFootball",
+        "BLBaseball",
+        "BLDodge"
+      ]
+    },
+    {
+      "name": "DODGE",
+      "symbol": "P_DODGE",
+      "source": "games/BLDodge/Art.cpp",
+      "rect": [
+        192,
+        0,
+        13,
+        18
+      ],
+      "source_shared_by": [
+        "BLBasket",
+        "BLSoccer",
+        "BLFootball",
+        "BLBaseball",
+        "BLDodge"
+      ],
+      "used_by": [
+        "BLFootball",
+        "BLDodge"
+      ]
+    },
+    {
+      "name": "HIT",
+      "symbol": "P_HIT",
+      "source": "games/BLDodge/Art.cpp",
+      "rect": [
+        224,
+        0,
+        13,
+        18
+      ],
+      "source_shared_by": [
+        "BLBasket",
+        "BLSoccer",
+        "BLFootball",
+        "BLBaseball",
+        "BLDodge"
+      ],
+      "used_by": [
+        "BLBasket",
+        "BLSoccer",
+        "BLFootball",
+        "BLBaseball",
+        "BLDodge"
+      ]
+    },
+    {
+      "name": "CHEER",
+      "symbol": "P_CHEER",
+      "source": "games/BLDodge/Art.cpp",
+      "rect": [
+        256,
+        0,
+        13,
+        18
+      ],
+      "source_shared_by": [
+        "BLBasket",
+        "BLSoccer",
+        "BLFootball",
+        "BLBaseball",
+        "BLDodge"
+      ],
+      "used_by": [
+        "BLBasket",
+        "BLSoccer",
+        "BLFootball",
+        "BLBaseball",
+        "BLDodge"
+      ]
+    },
+    {
+      "name": "VEX",
+      "symbol": "P_VEX",
+      "source": "libraries/CHBalls/src/RivalArt.cpp",
+      "rect": [
+        0,
+        32,
+        24,
+        24
+      ],
+      "source_shared_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLDodge",
+        "BLFoos",
+        "BLFootball",
+        "BLGolf",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPinball",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ],
+      "used_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLFoos",
+        "BLFootball",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ]
+    },
+    {
+      "name": "BLAZE",
+      "symbol": "P_BLAZE",
+      "source": "libraries/CHBalls/src/RivalArt.cpp",
+      "rect": [
+        32,
+        32,
+        24,
+        24
+      ],
+      "source_shared_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLDodge",
+        "BLFoos",
+        "BLFootball",
+        "BLGolf",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPinball",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ],
+      "used_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLFoos",
+        "BLFootball",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ]
+    },
+    {
+      "name": "CHIP",
+      "symbol": "P_BIRDIE",
+      "source": "libraries/CHBalls/src/RivalArt.cpp",
+      "rect": [
+        64,
+        32,
+        24,
+        24
+      ],
+      "source_shared_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLDodge",
+        "BLFoos",
+        "BLFootball",
+        "BLGolf",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPinball",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ],
+      "used_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLFoos",
+        "BLFootball",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ]
+    },
+    {
+      "name": "LIAM",
+      "symbol": "P_PIXEL",
+      "source": "libraries/CHBalls/src/RivalArt.cpp",
+      "rect": [
+        96,
+        32,
+        24,
+        24
+      ],
+      "source_shared_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLDodge",
+        "BLFoos",
+        "BLFootball",
+        "BLGolf",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPinball",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ],
+      "used_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLFoos",
+        "BLFootball",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ]
+    },
+    {
+      "name": "NANA",
+      "symbol": "P_NANA",
+      "source": "libraries/CHBalls/src/RivalArt.cpp",
+      "rect": [
+        128,
+        32,
+        24,
+        24
+      ],
+      "source_shared_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLDodge",
+        "BLFoos",
+        "BLFootball",
+        "BLGolf",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPinball",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ],
+      "used_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLFoos",
+        "BLFootball",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ]
+    },
+    {
+      "name": "CHAZ",
+      "symbol": "P_BRICK",
+      "source": "libraries/CHBalls/src/RivalArt.cpp",
+      "rect": [
+        160,
+        32,
+        24,
+        24
+      ],
+      "source_shared_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLDodge",
+        "BLFoos",
+        "BLFootball",
+        "BLGolf",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPinball",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ],
+      "used_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLFoos",
+        "BLFootball",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ]
+    },
+    {
+      "name": "MOUTH_SMILE",
+      "symbol": "MOUTH_SMILE",
+      "source": "libraries/CHBalls/src/RivalArt.cpp",
+      "rect": [
+        0,
+        64,
+        4,
+        2
+      ],
+      "source_shared_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLDodge",
+        "BLFoos",
+        "BLFootball",
+        "BLGolf",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPinball",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ],
+      "used_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLFoos",
+        "BLFootball",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ]
+    },
+    {
+      "name": "MOUTH_GRIN",
+      "symbol": "MOUTH_GRIN",
+      "source": "libraries/CHBalls/src/RivalArt.cpp",
+      "rect": [
+        32,
+        64,
+        4,
+        3
+      ],
+      "source_shared_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLDodge",
+        "BLFoos",
+        "BLFootball",
+        "BLGolf",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPinball",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ],
+      "used_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLFoos",
+        "BLFootball",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ]
+    },
+    {
+      "name": "MOUTH_FROWN",
+      "symbol": "MOUTH_FROWN",
+      "source": "libraries/CHBalls/src/RivalArt.cpp",
+      "rect": [
+        64,
+        64,
+        4,
+        2
+      ],
+      "source_shared_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLDodge",
+        "BLFoos",
+        "BLFootball",
+        "BLGolf",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPinball",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ],
+      "used_by": [
+        "BLAirHockey",
+        "BLBaseball",
+        "BLBasket",
+        "BLBeerPong",
+        "BLBowl",
+        "BLFoos",
+        "BLFootball",
+        "BLLawn",
+        "BLMarble",
+        "BLMiniGolf",
+        "BLPachinko",
+        "BLPong",
+        "BLPool",
+        "BLSkee",
+        "BLSoccer"
+      ]
+    }
+  ],
+  "sharing": {
+    "players": "All four sports carry the same BLDodge pose table. Seven poses are used by every sport, WIND by basketball/soccer, and DODGE by football. SIT is unused. Team, hair and shorts colours are remapped at runtime.",
+    "portraits": "The six rivals and mouth patches come from the common CHBalls kit, also used elsewhere in the collection.",
+    "sport_specific_sprites": "None. Soccer kick legs, football helmets, baseball caps/bats and jersey highlights are procedural overlays in Arena.cpp::player."
+  },
+  "procedural": {
+    "balls": "Sphere.cpp shades and rotates the balls per pixel; soccer uses SOCCER, the other three use SEAM with different colours. No stored ball sprite.",
+    "venue": "Arena.cpp draws crowds, benches, goals, hoops, uprights, bases and fields with geometry primitives.",
+    "effects_and_ui": "Selection arrows, shadows, trails, impact rings, fire, pops and text are drawn at runtime, not packed sprites."
+  },
+  "excluded_unused": [
+    "Art.cpp P_SIT is in the shared pose table but never selected by these four games.",
+    "Art.cpp BIG portraits and BIG expression patches are copied but never drawn by these four games.",
+    "RivalArt.cpp MOUTH_FLAT and MOUTH_O are not selected by rivals::portrait.",
+    "Cart cover PNGs are launcher artwork, not in-game sprites."
+  ]
+}

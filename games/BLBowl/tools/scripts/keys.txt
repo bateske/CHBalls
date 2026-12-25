@@ -1,0 +1,39 @@
+# The buttons: a quick solo game bowled by hand (stance, aim, hook, power, the
+# release on the gold mark), then the rest by the AI.
+wait 10
+tap A
+wait 5
+tap UP
+tap UP
+tap UP
+tap LEFT
+tap LEFT
+wait 2
+snap menu_solo
+tap DOWN
+tap DOWN
+tap DOWN
+tap A
+wait 20
+hold RIGHT
+wait 20
+release
+tap A
+hold LEFT
+wait 8
+release
+tap UP
+tap UP
+snap aimed
+tap A
+wait 40
+tap A
+wait 6
+snap release
+wait 30
+snap rolling
+idle 1
+snap second
+game
+wait 60
+snap over_solo

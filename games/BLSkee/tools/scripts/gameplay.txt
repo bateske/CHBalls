@@ -1,0 +1,29 @@
+# The README's one picture (docs/gameplay.gif): the title, the versus card,
+# a ball up the alley in the 3D view into the rings, the strategy view with
+# a jackpot. `chgame gif` runs this and joins the clips.
+rec start 3
+wait 110
+rec stop 01_title
+say JP3
+rec start 3
+wait 60
+rec stop 02_versus
+tap A
+wait 20
+# the alley cam: line up, charge, roll, over the hump
+rec start 3
+hold A
+wait 34
+release
+wait 110
+rec stop 03_alley
+# straight down: the aim, a jackpot
+idle 1
+tap SELECT
+wait 10
+rec start 3
+tap DOWN 10
+wait 10
+say A 80 -542 194
+wait 140
+rec stop 04_jackpot

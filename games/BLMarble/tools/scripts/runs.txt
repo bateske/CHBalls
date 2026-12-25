@@ -1,0 +1,57 @@
+# Every course played through by the autopilot, each its own GIF (out/runs):
+# the intro's pan and countdown, the run to the goal, the time bonus.
+# The original's framing; `chgame run tools/scripts/runs.txt out/runs`.
+say JR1
+rec start 4
+until 4
+say C1
+until 5 9000
+wait 140
+rec stop 1_warm_up
+say C0
+state
+say JR2
+rec start 4
+until 4
+say C1
+until 5 9000
+wait 140
+rec stop 2_ink_alley
+say C0
+state
+say JR3
+rec start 4
+until 4
+say C1
+until 5 9000
+wait 140
+rec stop 3_goo_garden
+say C0
+state
+say JR4
+rec start 4
+until 4
+say C1
+until 5 9000
+wait 140
+rec stop 4_sky_wires
+say C0
+state
+say JR5
+rec start 4
+until 4
+say C1
+until 5 9000
+wait 140
+rec stop 5_topsy_turvy
+say C0
+state
+say JR6
+rec start 4
+until 4
+say C1
+until 5 9000
+wait 140
+rec stop 6_last_roll
+say C0
+state

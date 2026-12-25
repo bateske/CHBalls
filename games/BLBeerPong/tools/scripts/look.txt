@@ -1,0 +1,66 @@
+# Every screen once: title, menu, versus, both views aiming, the meters, a throw,
+# the rebuttal (LAST CHANCE!) and the result.
+wait 30
+snap title
+tap A
+wait 10
+snap menu
+say JP0
+wait 30
+snap versus
+tap A
+wait 30
+snap aim3d
+tap SELECT
+wait 10
+snap aimtop
+tap UP
+wait 4
+tap A
+wait 60
+snap powertop
+tap A
+wait 30
+snap arctop
+tap SELECT
+wait 10
+snap arc3d
+tap SELECT
+wait 4
+say X 0 162 150
+wait 18
+snap flytop
+wait 30
+snap flytop2
+idle 30
+tap SELECT
+wait 10
+say X 0 162 150
+wait 18
+snap fly3d
+wait 14
+snap fly3d2
+wait 14
+snap fly3d3
+tap START
+wait 5
+snap flypause
+tap START
+wait 30
+snap settle3d
+idle 30
+snap next
+tap START
+wait 5
+snap pause
+tap B
+say R 3 1
+say X 2000 100 100
+idle 2
+say X 0 208 150
+wait 130
+snap lastchance
+wait 90
+snap rebuttal
+idle 30
+snap over

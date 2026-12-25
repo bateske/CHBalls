@@ -1,0 +1,22 @@
+# Calibrated host estimates of the device frame time: the title, the court
+# in play, a special in flight, the last knock-out and its orbit, the result.
+cal
+wait 30
+perf title
+say JP5
+wait 25
+tap A
+say R
+say C 1
+wait 80
+perf play
+holding 0
+say X
+wait 12
+perf special
+decided 2
+perf final
+wait 30
+perf orbit
+until 4 30
+perf result

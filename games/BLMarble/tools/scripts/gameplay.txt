@@ -1,0 +1,43 @@
+# The README's one picture (docs/gameplay.gif): the title (its marble on the
+# way down the first course), a course intro
+# panning up the course, the autopilot rolling the first course (SELECT:
+# the closer view half way), the steel
+# marble and the coils, the high wire's vacuums and pistons, a
+# smash and its sweep, the goal. `chgame gif` runs this.
+wait 60
+rec start 4
+wait 112
+rec stop 01_title
+say JR1
+rec start 4
+wait 80
+rec stop 02_intro
+until 4
+say C1
+rec start 4
+wait 56
+tap SELECT
+wait 64
+rec stop 03_warmup
+tap SELECT
+say JQ2
+say C1
+wait 200
+rec start 4
+wait 100
+rec stop 04_inky
+say JQ4
+say C1
+wait 600
+rec start 4
+wait 100
+rec stop 06_wires
+say X
+rec start 4
+wait 72
+rec stop 07_smash
+say W
+until 5
+rec start 4
+wait 60
+rec stop 08_goal

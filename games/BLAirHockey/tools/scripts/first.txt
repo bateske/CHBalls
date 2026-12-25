@@ -1,0 +1,72 @@
+# A first-timer from power-on: A, A, A into play on a fresh save (BIRDIE,
+# EASY), the move prompt by your mallet, the "A" prompt when the reach ring
+# shows, the first lunge, the first goal, a conceded goal.
+wait 2
+snap title
+tap A
+wait 1
+snap menu
+tap A
+wait 21
+snap versus
+tap A
+wait 2
+snap serve
+wait 9
+snap serve2
+hold UP
+wait 10
+release
+wait 60
+snap moved
+say X 500 640 1000 1000
+hold UP
+wait 8
+release
+wait 3
+snap prompt_a
+wait 8
+snap prompt_a2
+tap A 1
+wait 3
+snap lunge
+wait 3
+snap lunge2
+say G 0
+wait 8
+snap firstgoal_a
+wait 6
+snap firstgoal_b
+wait 10
+snap firstgoal_c
+wait 120
+say G 0
+wait 14
+snap double
+wait 120
+say G 1
+wait 14
+snap conceded
+# the rink cam: the prompts and a goal's rainbow there
+say JT
+say JP2
+wait 30
+tap A
+tap SELECT
+wait 30
+snap cam_move
+wait 8
+snap cam_move2
+hold LEFT
+wait 6
+release
+say X 500 520 1000 1000
+wait 9
+snap cam_a
+wait 8
+snap cam_a2
+say G 0
+wait 30
+snap cam_goal
+wait 8
+snap cam_goal2

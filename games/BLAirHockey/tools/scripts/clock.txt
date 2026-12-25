@@ -1,0 +1,12 @@
+# The possession clock: stand still after the serve; 3, 2, 1 over the puck, then TOO SLOW! and the rival serves.
+say JP3
+wait 30
+tap A
+wait 185
+snap clock3
+wait 120
+snap clock1
+wait 66
+snap timeup
+wait 60
+snap after

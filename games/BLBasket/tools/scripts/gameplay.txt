@@ -1,0 +1,17 @@
+# The README GIF: the title's own game up to its first dunk, the versus card,
+# then a chosen match (JP<seed>) with the computer playing for you: a three,
+# the rival's dunk, and yours.
+wait 40
+rec start 4
+wait 124
+rec stop 01_title
+say C 1
+say JP406
+rec start 4
+wait 45
+rec stop 02_versus
+tap A
+wait 40
+rec start 5
+wait 720
+rec stop 03_play

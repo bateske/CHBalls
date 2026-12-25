@@ -1,0 +1,8 @@
+build/
+out/
+__pycache__/
+*.pyc
+tools/chsim/build/
+
+# Previous local projects and packages kept outside normal build cleanup
+/.legacy/

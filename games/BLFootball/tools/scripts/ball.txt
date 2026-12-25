@@ -1,0 +1,179 @@
+# The human's man is a heavy, strong ball (the zoom pass, step s3):
+#   chgame run tools/scripts/ball.txt out/ball
+# `state` prints the H line: ... tick tier after(S) layers whistleS act(carrier) sound
+# charge boost speed/8 (the sound: 28 BOOST, 30 ZOOM2, 31 ZOOM3: a B tap, the
+# zoom rising with his speed; 16 LOCK, 17 ANKLES).
+#
+# 1. A kick return (J K0): he fields it, then UP (the view turned, step c:
+#    the returner runs up the screen) with B every 10 ticks: no meter, every tap kicks. The sizzle at
+#    his hip builds with his speed: a_tap1 (BOOST, about 450: none yet),
+#    b_tap3 (about 800: FX_A and gold), c_tap6 (ZOOM2, about 1,300: gold every
+#    tick, a dot thrown back), d_tap10 (ZOOM3, about 1,700: rainbow), then he
+#    runs into the coverage near 2,000 (e_break).
+say JK0
+wait 190
+hold UP
+step 6
+hold UP+B
+step 1
+hold UP
+step 3
+snap a_tap1
+state a_tap1
+step 6
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 3
+snap b_tap3
+state b_tap3
+step 6
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 3
+snap c_tap6
+state c_tap6
+step 6
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 3
+snap d_tap10
+state d_tap10
+step 6
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+snap e_break
+state e_break
+step 8
+snap f_break2
+release
+#
+# 2. B on the click: a QB run (J O), one tap off the snap (tick 20); the
+#    spy winds up on him (h_set) and locks at tick 41 (the "!" and the B
+#    cue); no taps through his wind-up; B on the tick after the lock: ANKLES,
+#    and he taps away from him (the zoom).
+say JO
+wait 20
+tap A
+wait 60
+tap A
+wait 16
+hold UP+B
+step 1
+hold UP
+step 12
+snap h_set
+step 9
+snap i_lock
+state i_lock
+hold UP+B
+step 1
+hold UP
+step 3
+snap j_ankles
+state j_ankles
+step 6
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 3
+snap k_ankles2
+state k_ankles2
+release
+#
+# 2b. The same with a press early in the wind-up (tick 33, 8 before the
+#     lock): only a tap (the zoom), and the juke waits 30 ticks: B on the
+#     click then does nothing (no ANKLES; no tap either, inside TAP_CD), and
+#     the spy dives at him (r_dive).
+say JO
+wait 20
+tap A
+wait 60
+tap A
+wait 16
+hold UP+B
+step 1
+hold UP
+step 12
+hold UP+B
+step 1
+hold UP
+state p_early
+step 8
+hold UP+B
+step 1
+hold UP
+state q_click
+step 3
+snap q_noankles
+state q_noankles
+step 12
+snap r_dive
+state r_dive
+release
+# 3. On defense (J D): your linebacker closes on the carrier with taps
+#    (UP: the view turned, step c, toward the offense, which attacks down the screen; free taps); the gold triangle over the QB within 5 yd; the CPU's men face
+#    where they are going while they slide.
+say JD
+wait 20
+tap A
+wait 100
+hold UP
+step 6
+hold UP+B
+step 1
+hold UP
+step 7
+hold UP+B
+step 1
+hold UP
+step 3
+snap l_close
+state l_close
+step 4
+hold UP+B
+step 1
+hold UP
+step 7
+snap m_close2
+step 8
+snap n_close3
+step 8
+snap o_close4
+release

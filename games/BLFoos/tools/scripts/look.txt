@@ -1,0 +1,41 @@
+# Every screen once: title, menu, versus card, the table in both views, a goal, the result.
+wait 30
+snap title
+tap A
+wait 10
+snap menu
+say JP5
+wait 30
+snap versus
+wait 90
+tap A
+wait 30
+snap serve3d
+wait 60
+snap play3d
+tap SELECT
+wait 10
+snap playtop
+say C
+wait 200
+snap aitop
+tap SELECT
+wait 120
+snap ai3d
+say B 900 300 26000 20000
+wait 8
+snap shot3d
+wait 30
+snap shot3d2
+untilgoal 20
+snap goal3d
+tap SELECT
+wait 20
+snap goaltop
+tap START
+wait 5
+snap pause
+tap START
+say W 1
+untilover 60
+snap over

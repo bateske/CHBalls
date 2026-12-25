@@ -1,0 +1,43 @@
+# Every screen once: title, menu, versus, the side-on court, a special in
+# flight and its hit, pause, the final knock-out's cinematic, the result.
+wait 30
+snap title
+tap A
+wait 10
+snap menu
+say JP5
+wait 30
+snap versus1
+wait 110
+snap versus2
+tap A
+wait 20
+snap ready
+say R
+wait 20
+snap play_start
+say C 1
+wait 150
+snap play1
+wait 150
+snap play2
+holding 2
+say X
+wait 9
+snap special
+wait 6
+snap special_flight
+wait 20
+snap special_after
+tap START
+wait 5
+snap pause
+tap START
+decided 4
+snap final_hit
+wait 30
+snap final_orbit
+wait 60
+snap final_late
+until 4 60
+snap result

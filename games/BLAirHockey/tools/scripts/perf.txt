@@ -1,0 +1,33 @@
+# Estimated device render times of each view.
+cal
+wait 30
+perf title
+tap A
+wait 10
+perf menu
+say JP3
+wait 30
+perf versus
+tap A
+wait 10
+say C 1
+wait 120
+perf top
+wait 37
+perf top2
+say X 300 600 1050 1040
+wait 3
+perf toptrail
+tap SELECT
+wait 20
+perf rink3d
+wait 41
+perf rink3d2
+say X 500 900 1020 1060
+wait 4
+perf rink3dtrail
+say G 0
+wait 30
+perf goal3d
+wait 30
+perf goal3d2

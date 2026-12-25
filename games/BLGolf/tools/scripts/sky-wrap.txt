@@ -1,0 +1,17 @@
+# Camera crosses north in both directions; the half-speed cloud layer must
+# move by at most one pixel, not jump by half the 128-pixel panorama.
+wait 30
+say JG14
+say JPS6
+wait 24
+tap A 1
+wait 30
+say A 65500 0 0 0
+wait 3
+snap north_before
+say A 35 0 0 0
+wait 3
+snap north_after
+say A 65500 0 0 0
+wait 3
+snap north_return

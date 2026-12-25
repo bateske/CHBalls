@@ -1,0 +1,82 @@
+# Zoom: a tapped breakaway (the zoom pass, step s3).
+#   chgame run tools/scripts/zoom.txt out/zoom
+# `state` prints the H line: ... act(carrier) sound charge boost speed/8
+# (the sound: 28 BOOST, 30 ZOOM2, 31 ZOOM3; 9 BIGHIT).
+#
+# A QB run (J O) with UP and B every 10 ticks from the snap: no meter, every
+# tap kicks him on and the sizzle at his hip builds with his speed:
+#   a_tier1 tick 34, about 740: FX_A dots every other tick
+#   b_tier2 tick 54, about 1,060: every tick, gold and FX_A
+#   c_tier3 tick 84, about 1,440: gold, and a dot thrown back behind him
+# then Z (the debug hook: his vy to 1,800, where the safety would have him)
+# and a tap: VMAX.
+#   e_tier5 tick 91, 2,000: rainbow, the back dot bigger and longer
+#   d_tier4 tick 97, about 1,880: rainbow
+# He stays in the frame (feet about row 100, under rows 60-112) at VMAX, and
+# at tick 102 the safety's dive meets him: BIGHIT (f_hit). perf zoom: VMAX,
+# the rainbow and the dots, ticks 84-100.
+cal
+say JO
+wait 20
+tap A
+wait 60
+tap A
+wait 16
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 3
+snap a_tier1
+state a_tier1
+step 6
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 3
+snap b_tier2
+state b_tier2
+step 6
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 3
+snap c_tier3
+state c_tier3
+perf before
+step 6
+say Z
+hold UP+B
+step 1
+hold UP
+snap e_tier5
+state e_tier5
+step 6
+snap d_tier4
+state d_tier4
+step 3
+hold UP+B
+step 1
+hold UP
+perf zoom
+step 2
+snap f_hit
+state f_hit
+step 6
+snap g_hit2
+release

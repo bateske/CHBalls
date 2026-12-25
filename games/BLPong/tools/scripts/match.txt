@@ -1,0 +1,18 @@
+# A whole REMIX match against PIXEL, your paddle played by the AI (C), to
+# the result screen.
+say JP13
+wait 10
+tap A
+wait 5
+say C 225
+untilpoint 30
+snap m01
+untilpoint 30
+snap m02
+untilpoint 30
+snap m03
+untilover 60
+snap result
+tap A
+wait 30
+snap again

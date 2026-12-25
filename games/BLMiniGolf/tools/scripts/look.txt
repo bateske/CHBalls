@@ -1,0 +1,47 @@
+# Every screen once: title, menu, versus, the hole intro, both views, a putt, the
+# pause menu, the card, the result.
+wait 30
+snap title
+tap A
+wait 10
+snap menu
+say JP2
+wait 30
+snap versus
+tap A
+wait 20
+snap intro_iso
+wait 100
+snap aim_iso
+tap SELECT
+wait 5
+snap aim_top
+hold A
+wait 30
+snap charge_top
+release
+wait 30
+snap roll_top
+tap SELECT
+wait 10
+snap roll_iso
+idle 10
+snap next_iso
+tap START
+wait 3
+snap pause
+tap B
+say JH1
+wait 20
+say C
+idle 20
+say C
+idle 20
+say C
+idle 40
+snap card
+say JP2
+wait 20
+tap A
+round 60
+snap over

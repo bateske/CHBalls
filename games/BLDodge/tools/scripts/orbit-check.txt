@@ -1,0 +1,6 @@
+# The cinematic clock: quarter-speed rules, a real-time camera, START pausing both.
+say JP5
+wait 25
+tap A
+orbitcheck
+snap returned

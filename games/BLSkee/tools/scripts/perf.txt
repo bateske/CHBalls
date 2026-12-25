@@ -1,0 +1,21 @@
+# Estimated device render times of the heavy views.
+cal
+wait 30
+perf title
+say JP7
+wait 30
+perf aim3d
+say A 0 0 150
+wait 30
+perf roll3d
+wait 30
+perf fly3d
+idle 1
+perf land3d
+tap SELECT
+wait 30
+perf aimtop
+say A 0 0 150
+wait 50
+perf flytop
+idle 1

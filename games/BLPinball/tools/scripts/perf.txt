@@ -1,0 +1,18 @@
+cal
+wait 30
+perf title
+tap A
+wait 12
+perf menu
+say I12
+tap A
+wait 25
+perf manor
+hold DOWN
+wait 64
+release
+wait 42
+perf arch
+say M
+wait 65
+perf multiball

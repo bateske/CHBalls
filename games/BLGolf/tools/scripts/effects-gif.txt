@@ -1,0 +1,45 @@
+# The same approach (Pebble Beach 7, 12 mph, the computer's swing at skill
+# 120) once per 3D effect candidate, recorded for side-by-side review:
+# none, 1 shot tracer, 2 horizon haze, 4 wind streaks.
+wait 30
+say JG14
+say E 0
+say JPS6
+say W 12
+wait 250
+say JV
+wait 30
+say C 120
+rec start 3
+wait 240
+rec stop abc0_none
+say E 1
+say JPS6
+say W 12
+wait 250
+say JV
+wait 30
+say C 120
+rec start 3
+wait 240
+rec stop abc1_tracer
+say E 2
+say JPS6
+say W 12
+wait 250
+say JV
+wait 30
+say C 120
+rec start 3
+wait 240
+rec stop abc2_haze
+say E 4
+say JPS6
+say W 12
+wait 250
+say JV
+wait 30
+say C 120
+rec start 3
+wait 240
+rec stop abc4_wind

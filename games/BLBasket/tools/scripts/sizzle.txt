@@ -1,0 +1,37 @@
+# Each kind of event's feedback (E <event> [who]: 0 you, 1 teammate, 2-3 the rival).
+say JP
+say JG
+wait 60
+say E 12 0
+wait 5
+snap s01_steal
+wait 40
+say E 22 0
+wait 4
+snap s02_call
+wait 40
+say E 10 0
+wait 6
+snap s03_your_block
+wait 60
+say E 7 0
+wait 3
+snap s04_dunk_pop
+wait 9
+snap s05_dunk_mid
+wait 80
+say E 6 0
+wait 10
+snap s06_three_streak
+wait 80
+say E 17 0
+wait 8
+snap s07_on_fire
+wait 80
+say E 7 2
+wait 8
+snap s08_rival_dunks
+wait 80
+say E 25 2
+wait 8
+snap s09_posterized

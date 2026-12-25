@@ -1,0 +1,31 @@
+# The last knock-out's bullet time: the camera starts side on, swings round
+# behind the thrower, goes once round slowly, and whips back.
+say JP5
+wait 25
+tap A
+say C 1
+say R
+decided 0
+snap orbit_00
+wait 20
+snap orbit_20
+wait 22
+snap orbit_42
+wait 22
+snap orbit_64
+wait 22
+snap orbit_86
+wait 22
+snap orbit_108
+wait 22
+snap orbit_130
+wait 22
+snap orbit_152
+wait 12
+snap orbit_164
+wait 6
+snap orbit_170
+wait 6
+snap orbit_176
+wait 10
+snap orbit_after

@@ -1,0 +1,17 @@
+cal
+say JG14
+say JPS6
+wait 24
+tap A 1
+wait 30
+say W14
+prof
+wait 60
+prof
+perf windy_coast
+say C
+wait 45
+prof
+wait 30
+prof
+perf coast_flight

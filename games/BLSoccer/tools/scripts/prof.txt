@@ -1,0 +1,14 @@
+# Profile slots in us (chgame run -D CHGAME_PROFILE=1): 0 stands, 1 ground,
+# 2 markings and rings, 3 players, 4 ball, effects and near side.
+wait 100
+prof
+say JP
+say JG
+say C 1
+wait 200
+prof
+wait 400
+prof
+tap SELECT
+wait 100
+prof

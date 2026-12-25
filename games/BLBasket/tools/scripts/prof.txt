@@ -1,0 +1,11 @@
+# Profile slots in us (chgame run -D CHGAME_PROFILE=1): 0 stands, 1 the court
+# and hoops, 2 rings and players, 3 ball, effects and near side.
+wait 100
+prof
+say JP
+say JG
+say C 1
+wait 200
+prof
+wait 300
+prof

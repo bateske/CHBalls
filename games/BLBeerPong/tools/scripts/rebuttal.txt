@@ -1,0 +1,28 @@
+# The end of a match: you sink CHAZ's last cup, the CLEARED! moment, CHAZ's
+# LAST CHANCE (a rebuttal: throw until a miss), then the result or OVERTIME.
+say JP0
+wait 30
+tap A
+wait 30
+say R 3 1
+say X 2000 100 100
+idle 2
+say X 0 208 150
+wait 30
+snap e0
+wait 30
+snap e1
+wait 30
+snap e2
+wait 30
+snap e3
+wait 40
+snap e4
+wait 40
+snap e5
+wait 60
+snap e6
+wait 60
+snap e7
+idle 30
+snap e8

@@ -1,0 +1,18 @@
+# The title through its loop: the reels, a REACH, the FEVER, the tulip, and
+# what the menu and a game look like after leaving it.
+wait 2
+snap t1_first
+wait 100
+snap t2_reels
+wait 150
+snap t3_reach
+wait 50
+snap t4_fever
+wait 100
+snap t5_shown
+wait 160
+snap t6_tulip
+wait 420
+snap t7_round2
+wait 500
+snap t8_again

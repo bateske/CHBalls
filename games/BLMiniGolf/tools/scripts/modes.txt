@@ -1,0 +1,8 @@
+say JP7
+wait 10
+round 60
+snap solo
+say JP6
+wait 10
+round 60
+snap twop

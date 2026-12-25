@@ -1,0 +1,27 @@
+# A whole frame of 8-ball against VEX, the human's shots played by the AI.
+say JP0
+wait 10
+say C
+idle 5
+snap m01
+say C
+idle 5
+snap m02
+say C
+idle 5
+snap m03
+say C
+idle 5
+snap m04
+say C
+idle 5
+snap m05
+say C
+idle 5
+snap m06
+say C
+idle 5
+snap m07
+say C
+idle 5
+snap m08

@@ -1,0 +1,17 @@
+# A whole match against PIXEL, your mallet played by the AI, to the result screen.
+say JP3
+wait 30
+tap A
+wait 10
+say C 1
+goal 10
+snap g1
+goal 10
+snap g2
+goal 10
+snap g3
+idle 60
+snap over
+tap A
+wait 10
+snap again

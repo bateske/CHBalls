@@ -1,0 +1,14 @@
+# Profile slots (chgame run -D CHGAME_PROFILE=1 tools/scripts/prof.txt out/prof):
+# 0 stars, 1 slabs, 2 sprites + occlusion, 3 particles, 4 HUD, 5 banner + shake.
+say JQ1
+say C1
+wait 300
+prof
+say JQ3
+say C1
+wait 700
+prof
+say JQ5
+say C1
+wait 900
+prof

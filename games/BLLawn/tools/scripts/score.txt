@@ -1,0 +1,30 @@
+# Each game to its end-of-end scoring (phase 4), both views.
+say JP2
+wait 40
+tap A
+say X
+phase 4 30
+snap curl_score1
+wait 40
+snap curl_score2
+say JV
+wait 20
+snap curl_score3
+say JP1
+wait 40
+tap A
+phase 4 50
+snap shuf_score1
+say JV
+wait 30
+snap shuf_score2
+say JP0
+wait 40
+tap A
+phase 4 60
+snap bocce_score
+say JP3
+wait 40
+tap A
+phase 2 10
+snap croq_roll

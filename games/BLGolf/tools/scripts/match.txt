@@ -1,0 +1,7 @@
+# A whole round (front nine) against BIRDIE, the human's shots played by
+# the computer at skill 200: ends on the result screen.
+say JP2
+tap A
+wait 10
+round 99 30
+snap over

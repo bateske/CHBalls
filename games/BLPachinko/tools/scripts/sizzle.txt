@@ -1,0 +1,26 @@
+# The sizzle pass: a newcomer's first seconds (A, A, A, hold A), the
+# first-time prompts, the pops (minor: a pocket; major: the FEVER's rainbow,
+# the tulip's), the result.
+wait 30
+tap A
+wait 2
+snap s01_menu
+tap A
+wait 22
+snap s02_start
+tap A
+wait 4
+snap s03_hold_prompt
+hold A
+wait 100
+snap s04_aim_prompt
+wait 140
+say H
+snap s05_play
+wait 3
+snap s06_play
+wait 3
+snap s07_play
+wait 3
+snap s08_play
+release

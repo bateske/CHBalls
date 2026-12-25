@@ -1,0 +1,31 @@
+# A first-time player: A, A, A from power-on, then plays by the prompts.
+wait 30
+tap A
+wait 4
+snap menu
+tap A
+wait 22
+tap A
+wait 2
+snap ready
+wait 70
+snap go
+wait 6
+snap prompt_throw
+tap B
+wait 3
+snap winding
+wait 10
+snap thrown
+wait 60
+snap later1
+hold LEFT
+wait 30
+release
+tap RIGHT 2
+wait 2
+tap RIGHT 2
+wait 12
+snap run
+wait 30
+snap later2

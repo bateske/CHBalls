@@ -1,0 +1,43 @@
+# Silver Circuit. Clips from one continuous Redline Rush game.
+rec start 3
+wait 106
+rec stop 01_title
+tap A
+wait 10
+rec start 3
+wait 36
+say I8
+wait 46
+rec stop 02_select
+tap A
+wait 16
+hold DOWN
+wait 64
+rec start 3
+release
+wait 1
+hold B+RIGHT
+wait 126
+rec stop 03_launch
+wait 294
+rec start 3
+release
+wait 27
+hold B+RIGHT
+wait 110
+rec stop 04_lap_one
+wait 290
+rec start 3
+release
+wait 27
+hold B+RIGHT
+wait 126
+rec stop 05_lap_two
+wait 274
+rec start 3
+release
+wait 27
+hold B+RIGHT
+wait 115
+rec stop 06_multiball
+release

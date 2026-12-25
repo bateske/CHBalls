@@ -1,0 +1,33 @@
+# The big moments: a 100 (jackpot), the charge meter, the rival's turn, a rattle.
+say JP3
+wait 30
+tap A
+wait 10
+say A 80 -542 194
+wait 60
+snap jp_fly
+wait 14
+snap jp_land
+wait 20
+snap jp_banner
+idle 1
+snap ai_think
+wait 50
+snap ai_aim
+wait 40
+snap ai_charge
+idle 1
+hold A
+wait 30
+snap charge3d
+release
+wait 20
+snap after
+idle 1
+tap SELECT
+wait 4
+hold A
+wait 30
+snap chargetop
+release
+idle 1

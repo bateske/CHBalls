@@ -1,0 +1,451 @@
+{
+  "cartSha256": "44f8c6d1ee4c27c8adb58a8ff292540146c975337c589e20b017308115e06ab9",
+  "sdSha256": "d9fcee75cbd9ca20229ea81fab34f49604b8379927c15b0771af5a8e72412391",
+  "gridPitchByDevicePixelRatio": {
+    "1": 3,
+    "1.25": 2,
+    "1.5": 4,
+    "1.75": 1,
+    "2": 5,
+    "3": 4
+  },
+  "totals": {
+    "rails": 23,
+    "targets": 116,
+    "controls": 410,
+    "poweredLaunches": 2432,
+    "catches": 3276,
+    "botMultiball": 757,
+    "perturbedMultiball": 1486,
+    "openingTrials": 4674,
+    "redlineCombinations": 704,
+    "auditedTicks": 47229107,
+    "renderedFrames": 27575
+  },
+  "tabulation": "See DESIGN.md and NOTES.md for test scope. The CHBalls export adds the project URL. Its binaries and other payloads match the reference export.",
+  "tables": [
+    {
+      "name": "HIGH SEAS",
+      "grade": "Easy",
+      "rails": 1,
+      "targets": 8,
+      "firstShot": "Ramp",
+      "releaseTicks": [
+        24,
+        31
+      ],
+      "controls": 24,
+      "poweredLaunches": 128,
+      "catches": 142,
+      "botMultiball": 36,
+      "perturbedMultiball": 98,
+      "jackpotTick": 1719,
+      "secondMultiballTick": 3382,
+      "emulatorWritesPerSecond": {
+        "rev0": 54.625,
+        "rev1": 54.75
+      }
+    },
+    {
+      "name": "ROBO ROMANCE",
+      "grade": "Club",
+      "rails": 1,
+      "targets": 2,
+      "firstShot": "Ramp",
+      "releaseTicks": [
+        24,
+        32
+      ],
+      "controls": 16,
+      "poweredLaunches": 128,
+      "catches": 199,
+      "botMultiball": 42,
+      "perturbedMultiball": 66,
+      "jackpotTick": 1308,
+      "secondMultiballTick": 3397,
+      "emulatorWritesPerSecond": {
+        "rev0": 60.0,
+        "rev1": 60.0
+      }
+    },
+    {
+      "name": "CINDER SHRINE",
+      "grade": "Expert",
+      "rails": 1,
+      "targets": 8,
+      "firstShot": "Drop",
+      "releaseTicks": [
+        27,
+        32
+      ],
+      "controls": 24,
+      "poweredLaunches": 128,
+      "catches": 168,
+      "botMultiball": 45,
+      "perturbedMultiball": 9,
+      "jackpotTick": 2293,
+      "secondMultiballTick": 3548,
+      "emulatorWritesPerSecond": {
+        "rev0": 56.875,
+        "rev1": 56.75
+      }
+    },
+    {
+      "name": "SCARLET SIEGE",
+      "grade": "Club",
+      "rails": 2,
+      "targets": 8,
+      "firstShot": "Ramp",
+      "releaseTicks": [
+        25,
+        31
+      ],
+      "controls": 24,
+      "poweredLaunches": 128,
+      "catches": 267,
+      "botMultiball": 24,
+      "perturbedMultiball": 39,
+      "jackpotTick": 2802,
+      "secondMultiballTick": 5139,
+      "emulatorWritesPerSecond": {
+        "rev0": 58.875,
+        "rev1": 58.875
+      }
+    },
+    {
+      "name": "AFTER HOURS",
+      "grade": "Expert",
+      "rails": 1,
+      "targets": 3,
+      "firstShot": "Bumper",
+      "releaseTicks": [
+        32,
+        32
+      ],
+      "controls": 17,
+      "poweredLaunches": 128,
+      "catches": 194,
+      "botMultiball": 37,
+      "perturbedMultiball": 19,
+      "jackpotTick": 1717,
+      "secondMultiballTick": 2664,
+      "emulatorWritesPerSecond": {
+        "rev0": 60.0,
+        "rev1": 60.125
+      }
+    },
+    {
+      "name": "VELVET HUSTLE",
+      "grade": "Expert",
+      "rails": 0,
+      "targets": 8,
+      "firstShot": "Lane",
+      "releaseTicks": [
+        24,
+        25
+      ],
+      "controls": 22,
+      "poweredLaunches": 128,
+      "catches": 205,
+      "botMultiball": 44,
+      "perturbedMultiball": 16,
+      "jackpotTick": 1503,
+      "secondMultiballTick": 2483,
+      "emulatorWritesPerSecond": {
+        "rev0": 53.125,
+        "rev1": 53.125
+      }
+    },
+    {
+      "name": "DEEP CURRENT",
+      "grade": "Expert",
+      "rails": 0,
+      "targets": 8,
+      "firstShot": "Bumper",
+      "releaseTicks": [
+        14,
+        14
+      ],
+      "controls": 23,
+      "poweredLaunches": 128,
+      "catches": 196,
+      "botMultiball": 35,
+      "perturbedMultiball": 15,
+      "jackpotTick": 1831,
+      "secondMultiballTick": 3570,
+      "emulatorWritesPerSecond": {
+        "rev0": 53.375,
+        "rev1": 53.25
+      }
+    },
+    {
+      "name": "FUSION STORM",
+      "grade": "Easy",
+      "rails": 2,
+      "targets": 6,
+      "firstShot": "Ramp",
+      "releaseTicks": [
+        24,
+        25
+      ],
+      "controls": 24,
+      "poweredLaunches": 128,
+      "catches": 145,
+      "botMultiball": 39,
+      "perturbedMultiball": 188,
+      "jackpotTick": 1894,
+      "secondMultiballTick": 2908,
+      "emulatorWritesPerSecond": {
+        "rev0": 57.625,
+        "rev1": 57.75
+      }
+    },
+    {
+      "name": "REDLINE RUSH",
+      "grade": "Easy",
+      "rails": 2,
+      "targets": 6,
+      "firstShot": "Ramp",
+      "releaseTicks": [
+        24,
+        31
+      ],
+      "controls": 23,
+      "poweredLaunches": 128,
+      "catches": 145,
+      "botMultiball": 52,
+      "perturbedMultiball": 192,
+      "jackpotTick": 1549,
+      "secondMultiballTick": 2720,
+      "emulatorWritesPerSecond": {
+        "rev0": 55.625,
+        "rev1": 56.0
+      }
+    },
+    {
+      "name": "NIGHT FARE",
+      "grade": "Easy",
+      "rails": 2,
+      "targets": 7,
+      "firstShot": "Ramp",
+      "releaseTicks": [
+        24,
+        31
+      ],
+      "controls": 23,
+      "poweredLaunches": 128,
+      "catches": 141,
+      "botMultiball": 39,
+      "perturbedMultiball": 114,
+      "jackpotTick": 2493,
+      "secondMultiballTick": 3427,
+      "emulatorWritesPerSecond": {
+        "rev0": 57.625,
+        "rev1": 57.625
+      }
+    },
+    {
+      "name": "GRAND ILLUSION",
+      "grade": "Easy",
+      "rails": 1,
+      "targets": 8,
+      "firstShot": "Ramp",
+      "releaseTicks": [
+        24,
+        31
+      ],
+      "controls": 21,
+      "poweredLaunches": 128,
+      "catches": 251,
+      "botMultiball": 44,
+      "perturbedMultiball": 156,
+      "jackpotTick": 1776,
+      "secondMultiballTick": 3138,
+      "emulatorWritesPerSecond": {
+        "rev0": 58.125,
+        "rev1": 57.875
+      }
+    },
+    {
+      "name": "IRON COMET",
+      "grade": "Club",
+      "rails": 2,
+      "targets": 8,
+      "firstShot": "Ramp",
+      "releaseTicks": [
+        32,
+        33
+      ],
+      "controls": 24,
+      "poweredLaunches": 128,
+      "catches": 152,
+      "botMultiball": 47,
+      "perturbedMultiball": 84,
+      "jackpotTick": 1605,
+      "secondMultiballTick": 3375,
+      "emulatorWritesPerSecond": {
+        "rev0": 58.375,
+        "rev1": 58.25
+      }
+    },
+    {
+      "name": "ODD MANOR",
+      "grade": "Club",
+      "rails": 2,
+      "targets": 7,
+      "firstShot": "Bumper",
+      "releaseTicks": [
+        30,
+        31
+      ],
+      "controls": 27,
+      "poweredLaunches": 128,
+      "catches": 186,
+      "botMultiball": 60,
+      "perturbedMultiball": 95,
+      "jackpotTick": 1625,
+      "secondMultiballTick": 2353,
+      "emulatorWritesPerSecond": {
+        "rev0": 47.375,
+        "rev1": 47.375
+      }
+    },
+    {
+      "name": "VERTIGO PARK",
+      "grade": "Club",
+      "rails": 3,
+      "targets": 8,
+      "firstShot": "Ramp",
+      "releaseTicks": [
+        27,
+        32
+      ],
+      "controls": 28,
+      "poweredLaunches": 128,
+      "catches": 144,
+      "botMultiball": 36,
+      "perturbedMultiball": 55,
+      "jackpotTick": 1452,
+      "secondMultiballTick": 3029,
+      "emulatorWritesPerSecond": {
+        "rev0": 50.375,
+        "rev1": 50.375
+      }
+    },
+    {
+      "name": "NEON RIDERS",
+      "grade": "Club",
+      "rails": 1,
+      "targets": 8,
+      "firstShot": "Drop",
+      "releaseTicks": [
+        13,
+        14
+      ],
+      "controls": 24,
+      "poweredLaunches": 128,
+      "catches": 145,
+      "botMultiball": 28,
+      "perturbedMultiball": 54,
+      "jackpotTick": 1583,
+      "secondMultiballTick": 3659,
+      "emulatorWritesPerSecond": {
+        "rev0": 57.75,
+        "rev1": 58.0
+      }
+    },
+    {
+      "name": "EMBER TEMPLE",
+      "grade": "Club",
+      "rails": 0,
+      "targets": 4,
+      "firstShot": "Bank",
+      "releaseTicks": [
+        24,
+        24
+      ],
+      "controls": 17,
+      "poweredLaunches": 128,
+      "catches": 139,
+      "botMultiball": 50,
+      "perturbedMultiball": 70,
+      "jackpotTick": 1181,
+      "secondMultiballTick": 2560,
+      "emulatorWritesPerSecond": {
+        "rev0": 60.0,
+        "rev1": 60.0
+      }
+    },
+    {
+      "name": "KITE FESTIVAL",
+      "grade": "Expert",
+      "rails": 0,
+      "targets": 4,
+      "firstShot": "Drop",
+      "releaseTicks": [
+        32,
+        33
+      ],
+      "controls": 19,
+      "poweredLaunches": 128,
+      "catches": 182,
+      "botMultiball": 19,
+      "perturbedMultiball": 29,
+      "jackpotTick": 1558,
+      "secondMultiballTick": 3556,
+      "emulatorWritesPerSecond": {
+        "rev0": 60.0,
+        "rev1": 59.75
+      }
+    },
+    {
+      "name": "ORBITAL DOCK",
+      "grade": "Easy",
+      "rails": 2,
+      "targets": 2,
+      "firstShot": "Ramp",
+      "releaseTicks": [
+        24,
+        31
+      ],
+      "controls": 15,
+      "poweredLaunches": 128,
+      "catches": 144,
+      "botMultiball": 38,
+      "perturbedMultiball": 166,
+      "jackpotTick": 1350,
+      "secondMultiballTick": 2838,
+      "emulatorWritesPerSecond": {
+        "rev0": 60.0,
+        "rev1": 60.0
+      }
+    },
+    {
+      "name": "TIDAL VAULT",
+      "grade": "Expert",
+      "rails": 0,
+      "targets": 3,
+      "firstShot": "Bumper",
+      "releaseTicks": [
+        26,
+        28
+      ],
+      "controls": 15,
+      "poweredLaunches": 128,
+      "catches": 131,
+      "botMultiball": 42,
+      "perturbedMultiball": 21,
+      "jackpotTick": 1638,
+      "secondMultiballTick": 3256,
+      "emulatorWritesPerSecond": {
+        "rev0": 60.25,
+        "rev1": 60.125
+      }
+    }
+  ],
+  "referenceCartSha256": "1fa8762f525479409cb38ee71989080d2d18799da3c2dce2ed454ac552183a8f",
+  "binarySha256": {
+    "rev0": "14a079fb5f6f83dca89e9a366dbb0afaf98b726bc975f986a6b97505779665ec",
+    "rev1": "38c74fb068148fc713181fbd4a0278dedbcf3ea9b4cbb84f97573055a63c81df"
+  }
+}

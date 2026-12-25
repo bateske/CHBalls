@@ -1,0 +1,24 @@
+# Estimated device render times: both views with a busy board, and FEVER.
+cal
+wait 30
+perf title
+say JG0
+say C 60
+wait 400
+perf play3d
+tap SELECT
+wait 60
+perf playtop
+say W 230
+say C 230
+wait 300
+perf busytop
+tap SELECT
+wait 60
+perf busy3d
+say F 3
+wait 400
+perf fever3d
+tap SELECT
+wait 60
+perf fevertop

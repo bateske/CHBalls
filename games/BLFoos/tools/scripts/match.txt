@@ -1,0 +1,15 @@
+# A whole match to 5 against CHAZ, your side played by the AI: a snap after every goal, then the result.
+say JP5
+wait 10
+tap A
+say C 220
+untilgoal 30
+snap g1
+untilgoal 30
+snap g2
+untilgoal 30
+snap g3
+untilgoal 30
+snap g4
+untilover 90
+snap result

@@ -1,0 +1,18 @@
+# A held from the break right through the rival's turn: hurried, the rival
+# still makes its own plan (it pots here) and the frame goes on.
+say JP0
+wait 30
+tap A
+wait 20
+tap A
+wait 10
+say A 0 200
+wait 5
+hold A
+wait 195
+snap rival1
+wait 100
+snap rival2
+wait 100
+release
+snap yours

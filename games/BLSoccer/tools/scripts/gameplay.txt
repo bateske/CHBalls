@@ -1,0 +1,21 @@
+# The README GIF: the title's own match up to its first goal, the versus card,
+# then a chosen match (JP<seed>) with the computer playing for you: a goal in
+# the action view, a save, and a goal on the whole field.
+wait 4
+rec start 4
+wait 126
+rec stop 01_title
+say C 1
+say JP2890
+rec start 4
+wait 45
+rec stop 02_versus
+tap A
+wait 55
+rec start 4
+wait 390
+rec stop 03_action
+tap SELECT
+rec start 4
+wait 160
+rec stop 04_field

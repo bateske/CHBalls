@@ -1,0 +1,78 @@
+# Every screen once.
+# The title: a live play of the CPU against itself under the cover's
+# lettering, silent (it cycles PASS v CLOSE, QB RUN v RUSH, HANDOFF v DEEP, PASS
+# v RUSH, a new play 90 ticks after each whistle).
+wait 30
+snap title
+wait 170
+snap title_run
+wait 400
+snap title_late
+# A: the menu on PLAY! (a fresh save: ROOKIE, 2 MIN, SOUND ON); A again: the
+# opening kickoff, in behind the wipe (no VERSUS), the view turned (you receive:
+# you are always at the bottom, step c).
+tap A
+wait 10
+snap menu
+tap A
+wait 4
+snap play_wipe
+wait 30
+snap play_kickoff
+# A kickoff the human kicks (the meter), then offense and defense (turned).
+say JK1
+wait 30
+snap kick_meter
+tap A
+wait 60
+snap kickoff
+say JO
+wait 20
+snap call_offense
+tap A
+wait 20
+snap reveal
+wait 50
+snap set_offense
+tap A
+wait 40
+# The suggested call here is a QB run. A while he carries does nothing (the
+# carrier's dive and the lateral are gone): he runs on.
+snap live_run
+tap A
+wait 60
+snap live_after
+wait 120
+snap result
+say JD
+wait 20
+snap call_defense
+tap A
+wait 70
+snap set_defense
+# Just after the snap: the "you" underline on the man the call features (the
+# linebacker, or the safety on DEEP), not the lineman in the center's block.
+wait 30
+snap live_snap
+wait 30
+snap live_defense
+wait 60
+snap live_defense2
+# SELECT does nothing (the wide view is gone); START pauses: RESUME / QUIT.
+tap SELECT
+snap live_select
+tap START
+wait 2
+snap pause
+tap DOWN
+wait 2
+snap pause_quit
+tap UP
+tap A
+wait 2
+say JH
+wait 30
+snap halftime
+say JF
+wait 60
+snap final

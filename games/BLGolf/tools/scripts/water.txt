@@ -1,0 +1,45 @@
+wait 30
+say JG14
+say JPS6
+wait 24
+tap A 1
+wait 30
+say W0
+rec start 4
+wait 256
+snap calm
+rec stop 01_calm
+say W14
+rec start 4
+wait 256
+snap windy
+rec stop 02_windy
+say C
+rec start 4
+wait 38
+snap ascending
+wait 30
+snap high
+wait 45
+snap descending
+wait 55
+rec stop 03_flight
+say JG1
+say JPS15
+wait 24
+tap A 1
+wait 30
+say W9
+snap cypress_shore
+tap SELECT 1
+wait 30
+snap cypress_top
+say JG15
+say JPS3
+wait 24
+tap A 1
+wait 30
+snap island_top
+tap SELECT 1
+wait 30
+snap island_shore

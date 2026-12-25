@@ -1,0 +1,49 @@
+# Every screen once: the title (its reels, its FEVER), menu, solo start, the board
+# in both views, FEVER with the AIM RIGHT prompt, the tulip open (aimed right),
+# pause, the result, the menu again, and the card pulled out.
+wait 60
+snap title
+wait 240
+snap title_fever
+tap A
+wait 10
+snap menu
+say JP0
+wait 40
+snap ready
+say JG0
+say C 40
+wait 300
+snap play3d
+tap SELECT
+wait 60
+snap playtop
+say C
+say W 40
+hold A
+say F 7
+wait 330
+snap aimright
+say W 210
+wait 300
+snap tuliptop
+tap SELECT
+hold A
+wait 120
+snap fever3d
+release
+tap START
+wait 5
+snap pause
+tap START
+say X
+wait 60
+snap over
+# the card pulled while the menu is up
+tap B
+wait 10
+say Z 1
+tap DOWN
+tap RIGHT
+wait 20
+snap no_card

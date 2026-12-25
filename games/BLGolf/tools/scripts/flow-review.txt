@@ -1,0 +1,49 @@
+wait 30
+say JG14
+say JPS6
+wait 90
+snap 01_flyover
+wait 160
+snap 02_aim
+hold DOWN
+wait 40
+release
+wait 2
+snap 03_near_target
+hold UP
+wait 40
+release
+hold LEFT
+wait 20
+release
+wait 2
+snap 04_moved_target
+tap A 1
+wait 6
+snap 05_dither
+wait 40
+snap 06_vertical
+wait 110
+snap 07_scanner_return
+tap B 1
+wait 30
+say I 40
+wait 30
+snap 08_putt_aim
+tap A 1
+wait 45
+snap 09_horizontal
+wait 120
+snap 10_putt_scanner
+tap B 1
+wait 30
+say C
+wait 90
+snap 11_holed
+wait 400
+snap 12_holed_wait
+tap A 1
+wait 40
+snap 13_scorecard
+wait 400
+snap 14_scorecard_wait

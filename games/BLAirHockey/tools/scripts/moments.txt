@@ -1,0 +1,28 @@
+# The big moments in the rink cam: their goal (the cam swings round to your
+# slot), and the match-deciding shot in slow motion.
+say JP3
+wait 30
+tap A
+wait 10
+tap SELECT
+wait 60
+say G 1
+wait 8
+snap they1
+wait 20
+snap they2
+wait 30
+snap they3
+wait 40
+snap they4
+wait 30
+say R 6 5
+say X 450 1250 1003 1045
+wait 6
+snap slow1
+wait 12
+snap slow2
+wait 12
+snap slow3
+wait 30
+snap slow4

@@ -1,0 +1,180 @@
+# Frame-to-frame sync (step j): does everything on the turf move together?
+#   chgame run tools/scripts/jitter.txt out/jitter
+#   python tools/jitter.py out/jitter
+# `track NAME N` steps N frames one at a time and keeps each frame's raw
+# framebuffer and the hook's W line (world and screen px) in NAME.trk;
+# tools/jitter.py measures, frame to frame, how the yard lines, hashes,
+# numbers, sidelines and turf flecks move, and each man's feet (his shadow),
+# the ball's shadow, the "you" cue and the pops against the field.
+#
+# 1. run: a QB run (J O, the suggested call) up the field, B every 10:
+#    the camera pans up the field with its lead, faster and faster.
+say JO
+wait 20
+tap A
+wait 60
+tap A
+wait 16
+hold UP+B
+track run 1
+hold UP
+track run 9
+hold UP+B
+track run 1
+hold UP
+track run 9
+hold UP+B
+track run 1
+hold UP
+track run 9
+hold UP+B
+track run 1
+hold UP
+track run 9
+hold UP+B
+track run 1
+hold UP
+track run 9
+hold UP+B
+track run 1
+hold UP
+track run 9
+release
+#
+# 2. kick: your kickoff (J K1), the meter stopped at once; the camera rides
+#    the ball down the field.
+say JK1
+wait 20
+tap A
+track kick 90
+#
+# 3. pass: PASS (J O, the first card), RIGHT, A: the ball in the air, the
+#    last 10 ticks at half speed, the catch and the run after it.
+say JO
+wait 10
+tap LEFT
+wait 4
+tap LEFT
+wait 4
+tap A
+wait 60
+tap A
+wait 30
+tap RIGHT
+wait 12
+tap A 1
+track pass 80
+#
+# 4. hit: on defense (J D), your dive into a big hit (I 2: the camera's kick
+#    spring, no shake), then the flight and the pile.
+say JD
+wait 20
+tap A
+wait 126
+track hit 4
+say I2
+hold A
+track hit 1
+release
+track hit 1
+hold A
+track hit 1
+release
+track hit 1
+hold A
+track hit 1
+release
+track hit 60
+#
+# 5. crush: the same with a crush (I 3): the kick, the shake, the smash frames.
+say JD
+wait 20
+tap A
+wait 126
+track crush 4
+say I3
+hold A
+track crush 1
+release
+track crush 1
+hold A
+track crush 1
+release
+track crush 1
+hold A
+track crush 1
+release
+track crush 50
+#
+# 6. drift: a kick return (J K0) rolled into a U-turn: the clods (pops)
+#    thrown on the turf while the camera turns with him.
+say JK0
+wait 190
+hold UP
+wait 24
+hold UP+LEFT
+track drift 10
+hold LEFT
+track drift 10
+hold DOWN+LEFT
+track drift 10
+hold DOWN
+track drift 24
+release
+#
+# 7. side: a QB run (J O) out to the left sideline and up it: the numbers,
+#    the sideline and the track in view while the camera pans both ways.
+say JO
+wait 20
+tap LEFT
+tap LEFT
+tap RIGHT
+tap RIGHT
+tap A
+wait 60
+tap A
+wait 16
+hold UP+LEFT
+wait 30
+hold LEFT
+wait 100
+track side 30
+hold UP+LEFT
+track side 30
+hold UP
+track side 30
+release
+#
+# 8. defense: the view turned (step c: you defend at the bottom). CLOSE
+#    (J D, the first card) against the QB run: your linebacker comes up the
+#    screen at the snap, B every 10, then cuts across after the carrier; the
+#    camera pans with the play, turned. (The hit, crush and drift tracks are
+#    turned too: J D, J K0.)
+say JD
+wait 25
+tap LEFT
+wait 2
+tap LEFT
+wait 2
+tap A
+wait 66
+hold UP+B
+track defense 1
+hold UP
+track defense 9
+hold UP+B
+track defense 1
+hold UP
+track defense 9
+hold UP+RIGHT+B
+track defense 1
+hold UP+RIGHT
+track defense 9
+hold UP+LEFT+B
+track defense 1
+hold UP+LEFT
+track defense 9
+hold LEFT
+track defense 30
+release
+track defense 30

@@ -1,0 +1,15 @@
+# The rink cam at a few moments (camera tuning).
+say JP3
+wait 30
+tap A
+wait 10
+say C 1
+tap SELECT
+wait 30
+snap c1
+wait 50
+snap c2
+wait 50
+snap c3
+wait 50
+snap c4

@@ -1,0 +1,25 @@
+# The title's loop, moment by moment (out/title/sheet.png), and its cost.
+cal
+say JT
+wait 2
+snap t1
+wait 20
+snap t2
+wait 50
+snap t3
+wait 50
+snap t4
+wait 32
+snap t5
+wait 10
+snap t6
+wait 14
+snap t7
+wait 40
+snap t8
+wait 28
+snap t9
+wait 30
+snap t10
+wait 40
+perf title

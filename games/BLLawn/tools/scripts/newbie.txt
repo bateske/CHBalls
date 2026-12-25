@@ -1,0 +1,33 @@
+# A first-timer on a fresh save: A, A, A into play, a tap (too short), then
+# held throws; the prompts at each step (DESIGN.md, sizzle pass).
+wait 30
+snap n1_title
+tap A
+wait 10
+snap n2_menu
+tap A
+wait 22
+snap n3_versus
+tap A
+wait 16
+snap n4_aim
+tap A
+wait 6
+snap n5_tap
+wait 30
+hold A
+wait 50
+snap n6_charge
+release
+wait 2
+snap n7_throw
+idle 1
+snap n8_next
+hold A
+wait 70
+snap n9_charge
+release
+wait 30
+snap n10_roll
+idle 1
+snap n11_after

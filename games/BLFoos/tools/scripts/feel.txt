@@ -1,0 +1,20 @@
+# The design pass's moments (your side played by the AI): a shot that beats
+# the defence in slow motion, the match point banner at the next serve, the
+# result's stats.
+say JP5
+wait 30
+tap A
+say C 230
+say W 2
+wait 60
+say B 860 270 27000 20300
+wait 4
+snap slow1
+wait 12
+snap slow2
+wait 12
+snap slow3
+untilgoal 172
+snap mp
+untilover 90
+snap result

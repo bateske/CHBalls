@@ -1,0 +1,38 @@
+# The README's one picture (docs/gameplay.gif): the title, the versus card,
+# the meters and the first cup in the strategy view, a rattler in the
+# thrower's cam (balls back), a third in a row (on fire).
+# `chgame gif` runs this and joins the clips.
+rec start 3
+wait 100
+rec stop 01_title
+say JP0
+rec start 3
+wait 70
+rec stop 02_versus
+tap A
+wait 20
+tap SELECT
+wait 10
+rec start 3
+tap UP
+wait 10
+tap A
+wait 50
+tap A
+wait 30
+say X 0 182 150
+wait 90
+rec stop 03_strategy
+idle 1
+tap SELECT
+wait 20
+rec start 3
+say X 35 215 140
+wait 150
+rec stop 04_rattler
+idle 1
+wait 20
+rec start 3
+say X 254 200 150
+wait 130
+rec stop 05_fire

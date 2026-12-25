@@ -1,0 +1,12 @@
+say JG0
+say JP2
+wait 35
+snap pine_valley
+say JG14
+say JP26
+wait 35
+snap pebble_beach
+say JG2
+say JP26
+wait 35
+snap st_andrews

@@ -1,0 +1,54 @@
+# Each hazard up close: the marble put beside it (G x y), a few frames.
+say JQ2
+say T 99
+say G 236 236
+wait 30
+snap inky
+say G 324 348
+wait 60
+snap zigs
+wait 80
+snap zigs2
+say G 572 452
+wait 20
+snap pipe
+say JQ3
+say T 99
+say G 470 460
+wait 60
+snap goo
+say G 600 612
+wait 40
+snap wave
+wait 30
+snap wave2
+say JQ4
+say T 99
+say G 244 276
+wait 40
+snap vacuum
+say G 372 484
+wait 60
+snap pistons
+say G 468 444
+wait 30
+snap catapult
+say G 756 764
+wait 90
+snap hammers
+say JQ5
+say T 99
+say G 400 360
+wait 60
+snap birds
+say G 690 700
+wait 40
+snap minis
+say JQ6
+say T 99
+say G 610 600
+wait 60
+snap retract
+say G 600 590
+wait 60
+snap inky6

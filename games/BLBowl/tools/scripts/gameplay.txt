@@ -1,0 +1,40 @@
+# The README's one picture (docs/gameplay.gif): the title's strike, the versus
+# card, a strike bowled by hand (power, then the release on the gold mark) down
+# the lane cam with the pin cam, the rival's first ball, and a split in the
+# strategy view. `chgame gif` runs this and joins the clips.
+wait 75
+rec start 3
+wait 114
+rec stop 01_title
+say JP0
+wait 9
+rec start 3
+wait 62
+rec stop 02_versus
+tap A
+wait 20
+rec start 3
+tap A
+wait 10
+tap A
+wait 42
+tap A
+wait 28
+tap A 1
+wait 6
+snap release
+wait 238
+rec stop 03_strike
+wait 45
+tap A
+wait 60
+rec start 3
+wait 168
+rec stop 04_rival
+idle 1
+tap SELECT
+wait 10
+rec start 3
+say A 0 16376 200 0
+wait 215
+rec stop 05_split

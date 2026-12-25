@@ -1,0 +1,15 @@
+# Estimated device render: the title, the action view, the whole field.
+wait 5
+cal
+wait 100
+perf title
+say JP
+say JG
+say C 1
+wait 200
+perf iso
+wait 400
+perf iso2
+tap SELECT
+wait 100
+perf top

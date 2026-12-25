@@ -1,0 +1,34 @@
+# The two views (SELECT): the original's framing and the closer one, on
+# several courses with the autopilot driving.
+say JQ1
+say C1
+wait 200
+snap c1far
+tap SELECT
+wait 10
+snap c1near
+wait 200
+snap c1near2
+say JQ2
+say C1
+wait 400
+snap c2near
+tap SELECT
+wait 10
+snap c2far
+tap SELECT
+say JQ4
+say C1
+wait 700
+snap c4near
+say JQ5
+say C1
+wait 700
+snap c5near
+say JQ6
+say C1
+wait 400
+snap c6near
+tap SELECT
+wait 10
+snap c6far

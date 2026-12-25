@@ -1,0 +1,40 @@
+# Feel: the reach ring (your lunge is ready and the puck is close enough
+# for it to home), the lunge into a smash, and A cutting a goal short.
+say JP3
+wait 30
+tap A
+wait 75
+say X 500 640 1000 1000
+wait 2
+snap noring
+hold UP
+wait 12
+release
+wait 2
+snap ring
+tap A 1
+wait 3
+snap lunge
+wait 4
+snap smash
+wait 40
+say G 1
+wait 40
+snap goal
+tap A 1
+wait 3
+snap skipped
+tap SELECT
+wait 60
+say X 500 640 1000 1000
+hold UP
+wait 12
+release
+snap ring3d
+say G 1
+wait 40
+tap A 1
+wait 10
+snap skip3d_a
+wait 25
+snap skip3d_b

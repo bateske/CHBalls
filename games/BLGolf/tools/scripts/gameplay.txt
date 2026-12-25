@@ -1,0 +1,56 @@
+# Automatic flyover, overhead target, dither, a real three-press swing
+# (timed for the eased scanner: power near 80%, then a PERFECT strike),
+# the horizontal green minigame, and an acknowledged scorecard.
+rec start 5
+wait 95
+rec stop 01_title
+say JG14
+say JPS6
+wait 120
+rec start 5
+wait 125
+rec stop 02_flyover
+rec start 4
+hold DOWN
+wait 20
+release
+hold LEFT
+wait 10
+release
+wait 14
+tap A 1
+wait 98
+tap A 1
+wait 47
+tap A 1
+wait 40
+rec stop 03_aim_and_swing
+rec start 5
+tap A 1
+wait 140
+rec stop 04_shot
+idle 10
+say I 40
+wait 30
+rec start 4
+wait 12
+tap A 1
+wait 45
+wait 25
+tap A 1
+wait 80
+rec stop 05_putting
+# A perfect planned putt gives a compact payoff example.
+say JPS6
+wait 245
+say I 40
+wait 30
+tap SELECT 1
+wait 30
+say C
+wait 50
+rec start 5
+wait 70
+tap A 1
+wait 60
+rec stop 06_scorecard

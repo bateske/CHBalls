@@ -1,0 +1,14 @@
+# Estimated device render: the title, then two stretches of play.
+wait 5
+cal
+wait 100
+perf title
+wait 300
+perf title2
+say JP
+say JG
+say C 1
+wait 200
+perf play
+wait 300
+perf play2

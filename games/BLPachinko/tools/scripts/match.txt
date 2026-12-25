@@ -1,0 +1,16 @@
+# A high-score game played by the computer (aiming at the start pocket,
+# swinging right in a FEVER), cashed out after 40 s; then a time attack.
+say JG0
+say C 40
+wait 1200
+snap m01
+wait 1200
+snap m02
+say X
+wait 60
+snap m03_over
+say JG1
+say C 40
+say T 20
+untilover 30
+snap m04_race_over

@@ -1,0 +1,45 @@
+# EASY's assist after the break: the cue starts lined up on a pot and the
+# power bar marks the power that sends it; hold A to the mark: FIRST POT!
+say JP0
+wait 30
+tap A
+wait 20
+tap A
+wait 30
+tap SELECT
+wait 20
+say A 0 255
+idle 1
+snap lined
+tap SELECT
+wait 30
+snap lined3d
+tap SELECT
+wait 20
+hold A
+wait 20
+snap charge
+wait 23
+release
+wait 30
+snap s30
+wait 6
+snap s36
+wait 6
+snap s42
+wait 6
+snap s48
+wait 10
+snap s58
+wait 20
+snap s78
+wait 30
+snap s108
+wait 6
+snap pot6
+wait 6
+snap pot12
+wait 8
+snap pot20
+idle 1
+snap next

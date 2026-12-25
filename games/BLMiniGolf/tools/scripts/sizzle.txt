@@ -1,0 +1,84 @@
+# The sizzle pass: a newcomer's first seconds (A, A, A, A into play), the
+# prompts, a tap that does not putt, the charge prompt, a minor pop (the
+# putt), a wall knock, and a major one (the cup's rainbow).
+wait 20
+snap s01_title
+tap A
+wait 4
+snap s02_menu
+tap A
+wait 30
+snap s03_versus
+tap A
+wait 14
+snap s04_intro
+tap A
+wait 10
+snap s05_aim_prompt
+tap A
+wait 6
+snap s06_tap_flash
+wait 30
+hold A
+wait 20
+snap s07_charge_prompt
+release
+wait 2
+snap s08_putt_pop
+wait 4
+snap s09_putt_pop2
+wait 200
+snap s10_after
+# a wall knock: a firm putt straight up FIRST TEE's right wall
+say JH1
+wait 120
+say A 12000 200
+wait 12
+snap s11_wall
+wait 3
+snap s12_wall2
+# the major one: PRO's line on DOGLEG drops (a hole in one, rainbow)
+say JH2
+wait 120
+say C 245
+wait 236
+snap s13_ace
+wait 3
+snap s14_ace
+wait 3
+snap s15_ace
+wait 3
+snap s16_ace
+wait 3
+snap s17_ace
+wait 3
+snap s18_ace
+wait 3
+snap s19_ace
+wait 3
+snap s20_ace
+wait 3
+snap s21_ace
+wait 3
+snap s22_ace
+wait 3
+snap s23_ace
+wait 3
+snap s24_ace
+wait 3
+snap s25_ace
+wait 3
+snap s26_ace
+wait 3
+snap s27_ace
+wait 4
+snap s28_ace
+wait 4
+snap s29_ace
+wait 4
+snap s30_ace
+wait 4
+snap s31_ace
+wait 4
+snap s32_ace
+wait 4

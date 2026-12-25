@@ -1,0 +1,16 @@
+# Two players: P1 on the d-pad, P2 on A / B and SELECT.
+wait 10
+say JP6
+wait 70
+snap p2serve
+hold UP
+wait 20
+release
+hold A
+wait 20
+release
+wait 40
+snap p2play
+tap SELECT 12
+wait 2
+snap p2kick

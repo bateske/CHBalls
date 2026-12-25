@@ -1,0 +1,56 @@
+# Every screen once: title, menu, versus, tip-off, live play, a dunk, pause, a break, the final horn, the results.
+wait 20
+snap title
+tap A
+snap menu
+tap A
+wait 30
+snap versus
+until 2 10
+snap tipoff
+wait 52
+snap tip_jump
+tap A
+wait 20
+snap tip_won
+say C 1
+wait 150
+snap play
+wait 200
+snap play2
+say C 0
+say J D
+wait 2
+snap drive
+tap RIGHT 2
+hold RIGHT
+wait 18
+hold RIGHT+A
+wait 12
+snap dunk_fly
+hold RIGHT
+wait 10
+snap dunk_rim
+release
+wait 30
+snap dunk_after
+tap START
+snap pause
+tap START
+say C 1
+say J L1
+wait 130
+snap break
+say J L4
+wait 90
+snap final
+until 4 50
+snap result
+say J G
+say J R12
+wait 40
+snap result_close
+say J G
+say J R22
+wait 40
+snap result_draw

@@ -1,0 +1,11 @@
+# Frame-by-frame: one handoff into the defense (every frame recorded) for judging hit impact.
+say JO
+wait 10
+tap RIGHT
+wait 4
+tap A
+wait 60
+tap A
+rec start 1
+wait 150
+rec stop hit

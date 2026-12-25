@@ -1,0 +1,43 @@
+# A whole race: six courses, the autopilot driving (C1), the clock topped
+# up at each start (T 99), and near the last goal put there (W) so it
+# reaches the final tally.
+say JR1
+until 4
+say T 99
+say C1
+until 5
+snap c1
+state
+until 4
+say T 99
+say C1
+until 5
+snap c2
+state
+until 4
+say T 99
+say C1
+until 5
+snap c3
+state
+until 4
+say T 99
+say C1
+until 5
+snap c4
+state
+until 4
+say T 99
+say C1
+until 5
+snap c5
+state
+until 4
+say T 99
+say C1
+wait 60
+say W
+until 7
+wait 80
+snap result
+state

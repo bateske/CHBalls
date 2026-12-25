@@ -1,0 +1,35 @@
+# The sizzle pass's feedback, one event at a time (E <event> [team]).
+say JP
+say JG
+wait 40
+say E 13 0
+wait 5
+snap s01_contact
+wait 40
+say E 7 0
+wait 4
+snap s02_strike
+wait 40
+say E 8 1
+wait 6
+snap s03_out
+wait 60
+say E 10 0
+wait 3
+snap s04_big_pop
+wait 9
+snap s05_big_mid
+wait 12
+snap s06_big_late
+wait 80
+say E 10 0
+wait 10
+snap s07_streak
+wait 80
+say E 10 1
+wait 8
+snap s08_rival_scores
+wait 80
+say E 9 0
+wait 6
+snap s09_base_hit

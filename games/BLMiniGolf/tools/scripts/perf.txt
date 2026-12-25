@@ -1,0 +1,30 @@
+# Estimated device render times of the heavy views.
+cal
+wait 30
+perf title
+say JH9
+wait 30
+perf intro_iso
+wait 100
+perf aim_iso
+tap SELECT
+wait 10
+perf aim_top
+tap SELECT
+wait 10
+say JH4
+wait 120
+perf mill_iso
+tap SELECT
+wait 10
+perf mill_top
+tap SELECT
+say JH6
+wait 120
+perf bumpers_iso
+say C
+wait 30
+perf roll_iso
+say JH5
+wait 120
+perf creek_iso

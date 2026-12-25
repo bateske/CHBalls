@@ -1,0 +1,58 @@
+# The meter ramps side by side (X n), on two venues: the swing near the top
+# and a putt. Simulator only.
+wait 30
+say JG14
+say JPS6
+wait 250
+tap A 1
+wait 26
+wait 75
+say X 0
+wait 1
+snap a0_swing
+say X 1
+wait 1
+snap a1_swing
+say X 2
+wait 1
+snap a2_swing
+say X 3
+wait 1
+snap a3_swing
+tap B 1
+wait 30
+say I 40
+wait 30
+tap A 1
+wait 30
+wait 60
+say X 0
+wait 1
+snap a0_putt
+say X 1
+wait 1
+snap a1_putt
+say X 2
+wait 1
+snap a2_putt
+say X 3
+wait 1
+snap a3_putt
+say JG9
+say JPS2
+wait 250
+tap A 1
+wait 26
+wait 75
+say X 0
+wait 1
+snap b0_swing
+say X 1
+wait 1
+snap b1_swing
+say X 2
+wait 1
+snap b2_swing
+say X 3
+wait 1
+snap b3_swing

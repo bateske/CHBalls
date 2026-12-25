@@ -1,0 +1,19 @@
+# A first-time player at bat: the swing prompt, the NOW! cue, a swing.
+wait 10
+tap A
+tap A
+wait 10
+tap A
+wait 30
+snap n01_ready
+wait 60
+snap n02_pitch
+wait 20
+snap n03_now
+tap A
+wait 2
+snap n04_swing
+wait 12
+snap n05_flight
+wait 40
+snap n06_after

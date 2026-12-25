@@ -1,0 +1,15 @@
+# Profile slots of the alley cam: 0 hall, 1 back wall and sides, 2 the board,
+# 3 lane, 4 marks and ball; on the title 5 is the lettering. The title, aiming,
+# a ball rolling, over the board.
+wait 30
+prof
+wait 60
+prof
+say JP7
+wait 30
+prof
+say A 0 0 150
+wait 30
+prof
+wait 30
+prof

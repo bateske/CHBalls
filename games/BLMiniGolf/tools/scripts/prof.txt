@@ -1,0 +1,9 @@
+# Profile slots (chgame run -D CHGAME_PROFILE=1): 0 background, 1 floor+pads, 2 aim+list, 3 items.
+say JH9
+wait 130
+prof
+wait 30
+prof
+say JH4
+wait 130
+prof

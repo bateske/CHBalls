@@ -1,0 +1,19 @@
+# Profile slots of the 3D view: 0 hall, 1 table, 2 rods, men and ball; on the
+# title 5 is the lettering. The title, the broadcast view, a shot up close.
+wait 200
+prof
+wait 200
+prof
+say JP5
+wait 20
+tap A
+wait 30
+prof
+say C
+wait 300
+prof
+wait 120
+prof
+say B 900 300 26000 20000
+wait 20
+prof

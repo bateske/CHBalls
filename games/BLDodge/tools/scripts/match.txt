@@ -1,0 +1,10 @@
+# A whole match against CHAZ with your team on autopilot, to the result.
+say JP5
+wait 25
+tap A
+say C 1
+say R
+decided 10
+snap decided
+until 4 60
+snap result

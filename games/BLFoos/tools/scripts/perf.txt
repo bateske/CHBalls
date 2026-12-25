@@ -1,0 +1,30 @@
+# Estimated device render times of the heavy views.
+cal
+wait 30
+perf title
+wait 300
+perf title_b
+wait 300
+perf title_c
+say JP5
+wait 20
+tap A
+wait 60
+perf serve3d
+say C
+wait 240
+perf play3d
+wait 120
+perf play3d_b
+say B 900 300 26000 20000
+wait 8
+perf shot3d
+untilgoal 10
+perf goal3d
+wait 60
+perf goal3d_b
+tap SELECT
+wait 30
+perf playtop
+wait 120
+perf playtop_b

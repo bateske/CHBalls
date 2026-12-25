@@ -1,0 +1,28 @@
+# The README's one picture (docs/gameplay.gif): the title, the versus card,
+# the side-on court in play (autopilot), a run-up special, and the last
+# knock-out's blast and cinematic. `chgame gif` runs this and joins the clips.
+say JT
+wait 26
+rec start 3
+wait 114
+rec stop 01_title
+say JP5
+rec start 3
+wait 60
+rec stop 02_versus
+tap A
+say R
+wait 20
+say C 1
+rec start 3
+wait 195
+rec stop 03_play
+holding 0
+say X
+rec start 3
+wait 66
+rec stop 04_special
+decided 0
+rec start 3
+wait 180
+rec stop 05_finish

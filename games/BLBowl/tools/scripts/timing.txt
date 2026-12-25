@@ -1,0 +1,9 @@
+# Timing: one human frame bowled by C, then the rival's frame, traced (state changes by frame).
+say JP0
+wait 30
+tap A
+wait 5
+say C
+trace 1200
+say C
+trace 1500

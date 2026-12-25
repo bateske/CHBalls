@@ -1,0 +1,30 @@
+# The title's attract mode: moments through its loop.
+cal
+wait 2
+snap t0
+wait 60
+snap t1
+perf title
+wait 90
+snap t2
+wait 120
+snap t3
+perf title_b
+wait 150
+snap t4
+wait 200
+snap t5
+perf title_c
+untilgoal 4
+snap goal
+wait 40
+snap goal2
+perf title_d
+wait 120
+snap after
+tap START
+wait 5
+snap menu
+tap B
+wait 60
+snap back

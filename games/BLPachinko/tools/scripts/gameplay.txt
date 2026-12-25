@@ -1,0 +1,39 @@
+# The README's one picture (docs/gameplay.gif): the title, the solo menu,
+# balls down the left road in the machine view, the strategy view, a
+# FEVER, the AIM RIGHT prompt, the knob swung right (UP), the tulip open.
+# `chgame gif` runs this and joins the clips.
+rec start 3
+wait 110
+rec stop 01_title
+tap A
+rec start 3
+wait 60
+rec stop 02_menu
+tap A
+say W 40
+wait 10
+hold A
+wait 240
+rec start 3
+wait 120
+rec stop 03_machine
+tap SELECT
+hold A
+rec start 3
+wait 90
+rec stop 04_front
+say F 7
+wait 120
+rec start 3
+wait 110
+hold A+UP
+wait 20
+hold A
+wait 130
+rec stop 05_fever
+tap SELECT
+hold A
+rec start 3
+wait 180
+rec stop 06_tulip
+release

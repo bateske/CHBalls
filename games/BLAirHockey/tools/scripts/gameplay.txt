@@ -1,0 +1,26 @@
+# The README's one picture (docs/gameplay.gif): the title, the versus card,
+# a rally in the strategy view, the rink cam, a goal and its explosion.
+# `chgame gif` runs this and joins the clips.
+rec start 3
+wait 110
+rec stop 01_title
+say JP3
+rec start 3
+wait 80
+rec stop 02_versus
+tap A
+wait 10
+say C 1
+wait 4
+rec start 2
+wait 140
+rec stop 03_top
+tap SELECT
+wait 10
+rec start 2
+wait 160
+rec stop 04_rinkcam
+say G 0
+rec start 2
+wait 120
+rec stop 05_goal

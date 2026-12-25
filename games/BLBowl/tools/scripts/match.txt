@@ -1,0 +1,9 @@
+# A whole ten-frame game against BLAZE, the human's balls bowled by the AI,
+# to the result screen.
+say JP0
+wait 10
+tap A
+wait 10
+game
+wait 60
+snap over

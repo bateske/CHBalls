@@ -1,0 +1,26 @@
+# The README GIF: the title's own game up to its first home run, the versus
+# card, then a chosen game (JP<seed>) with the computer batting for you: a
+# base hit and a home run in the action view, and a hit on the whole field.
+wait 4
+rec start 4
+wait 116
+rec stop 01_title
+say C 1
+say JP1343
+rec start 4
+wait 45
+rec stop 02_versus
+tap A
+wait 60
+rec start 4
+wait 200
+rec stop 03_hit
+wait 130
+rec start 4
+wait 190
+rec stop 04_homer
+tap SELECT
+wait 95
+rec start 4
+wait 175
+rec stop 05_field

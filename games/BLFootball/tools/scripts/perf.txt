@@ -1,0 +1,126 @@
+# Estimated device frame times of the heavy views. Two more live with their
+# plays: `perf zoom` (VMAX, the rainbow sizzle, the dots) in zoom.txt and
+# `perf blammo` (the wall slam's first 30 frames) in td.txt.
+cal
+wait 30
+perf title
+# The title's live play at its busiest: the handoff's pile (look.txt's title_late).
+wait 540
+perf title_pile
+say JO
+wait 20
+perf call
+tap A
+wait 60
+tap A
+wait 30
+perf live
+wait 40
+perf live_late
+say JK1
+wait 20
+perf meter
+# The hit: on defense, a crush forced (I 3) as in hits.txt.
+# The contact frame alone (R0: the smash remap, the spark, white figures),
+# then the hitstop and tumble, then the pile coming on (men, the pops, scuffs).
+say JD
+wait 20
+tap A
+wait 130
+say I3
+tap A 1
+tap A 1
+tap A 1
+step 3
+perf before_contact
+step 1
+perf smash
+step 26
+perf hitstop_tumble
+step 45
+perf pile
+# The drift (step d): a kick return (J K0) rolled into a U-turn; the green
+# arc, then 20 ticks of the charged rainbow drift (dust every tick, the pose
+# juddering), as drift.txt section 2.
+say JK0
+wait 190
+hold UP
+wait 24
+hold UP+LEFT
+step 10
+hold LEFT
+step 10
+hold DOWN+LEFT
+step 8
+perf drift_green
+step 2
+hold DOWN
+step 18
+perf drift
+release
+# The flight (step e): your perfect dive at the gold triangle (hits.txt
+# section 3: CLOSE, B every 8 ticks to close, A in the band): the contact and
+# freeze, then 40 frames of the flight at half speed (the arc, the quarter
+# turns, the rainbow pops), then the landing, the hop and the skid to the rest
+# point.
+say JD
+wait 25
+tap LEFT
+wait 2
+tap LEFT
+wait 2
+tap A
+release
+step 100
+hold B
+step 1
+release
+step 7
+hold B
+step 1
+release
+step 7
+hold B
+step 1
+release
+step 7
+hold B
+step 1
+release
+step 7
+hold B
+step 1
+release
+step 7
+hold B
+step 1
+release
+step 3
+hold A
+step 1
+release
+step 13
+perf flight_smash
+step 40
+perf flight
+step 24
+perf flight_land
+# The pass (zoom s2; the arcs, step b): the read (the lock-on, the arrow, the aim
+# arc and its shadow), then the ball in the air (scaled, its 16-place arced
+# trail and its shadow) as pass.txt.
+say JO
+wait 10
+tap LEFT
+wait 4
+tap LEFT
+wait 4
+tap A
+wait 60
+tap A
+wait 30
+tap RIGHT
+wait 12
+perf pass_read
+tap A
+step 20
+perf pass_air

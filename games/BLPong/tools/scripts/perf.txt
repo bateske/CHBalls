@@ -1,0 +1,23 @@
+# Estimated device render times: both views, a serve, a rally, multi-ball.
+cal
+wait 30
+perf title
+say JP13
+wait 10
+tap A
+wait 20
+perf serve3d
+tap A
+wait 40
+perf rally3d
+say C 240
+wait 120
+perf rally3d_b
+say U 1
+wait 150
+perf multi3d
+tap SELECT
+wait 10
+perf multitop
+wait 100
+perf rallytop

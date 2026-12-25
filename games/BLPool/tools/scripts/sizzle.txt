@@ -1,0 +1,40 @@
+# The particles: a full-power break (rainbow pops on the break's hit), pots,
+# a win (the fountain). Frames for reading the pops mid-life.
+say JP0
+wait 30
+tap A
+wait 20
+tap A
+wait 30
+tap SELECT
+wait 20
+say A 0 255
+wait 14
+snap brk14
+wait 3
+snap brk17
+wait 3
+snap brk20
+wait 6
+snap brk26
+wait 10
+snap brk36
+wait 20
+snap brk56
+idle 1
+snap after
+say C
+wait 40
+snap c40
+wait 20
+snap c60
+wait 20
+snap c80
+# the win: rainbow banner, rainbow fountain
+say JW
+wait 8
+snap win8
+wait 16
+snap win24
+wait 24
+snap win48

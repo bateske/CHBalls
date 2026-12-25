@@ -1,0 +1,49 @@
+# The README's one picture (docs/gameplay.gif): the title's end of bocce, the
+# versus card, bocce in the isometric view (a throw, the rival's reply), the
+# strategy view, and a curling stone swept to the house. `chgame gif` runs this
+# and joins the clips.
+wait 40
+rec start 3
+wait 110
+rec stop 01_title
+say JP0
+wait 9
+rec start 3
+wait 62
+rec stop 02_versus
+tap A
+wait 10
+say C
+idle 1
+say C
+rec start 4
+wait 190
+rec stop 03_bocce
+idle 1
+tap SELECT
+wait 4
+rec start 4
+say C
+wait 140
+rec stop 04_top
+say JP2
+say JV
+wait 40
+tap A
+wait 10
+tap B+UP
+rec start 4
+hold A
+wait 68
+release
+wait 40
+tap A 2
+tap A 2
+tap A 2
+tap A 2
+tap A 2
+tap A 2
+tap A 2
+tap A 2
+wait 150
+rec stop 05_curling

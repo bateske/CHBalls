@@ -1,0 +1,21 @@
+cal
+say JG0
+say JPS0
+wait 30
+tap A
+wait 40
+prof
+wait 60
+prof
+perf pine_3d
+tap SELECT
+wait 60
+prof
+perf pine_top
+say JG2
+say JPS0
+wait 30
+tap A
+wait 60
+prof
+perf st_andrews

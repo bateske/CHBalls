@@ -1,0 +1,41 @@
+# The meters, still and moving: the full swing standing at the right edge
+# (rising, at the top, locked, the return, the strike) and the green putt
+# lying above the HUD. Pebble Beach 7, solo.
+wait 30
+say JG14
+say JPS6
+wait 250
+tap A 1
+wait 26
+snap m01_start
+rec start 2
+wait 120
+rec stop m_swing_scan
+snap m02_rising
+wait 20
+snap m03_high
+tap A 1
+wait 2
+snap m04_locked
+wait 8
+snap m05_return
+wait 8
+snap m06_near_mark
+tap A 1
+wait 1
+snap m07_struck
+wait 20
+snap m08_feedback
+tap B 1
+wait 30
+say I 40
+wait 30
+tap A 1
+wait 30
+snap p01_putt_start
+rec start 2
+wait 140
+rec stop m_putt_scan
+snap p02_putt_scan
+wait 30
+snap p03_putt_scan

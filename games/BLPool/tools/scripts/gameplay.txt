@@ -1,0 +1,37 @@
+# The README's one picture (docs/gameplay.gif): the title's break, the versus card,
+# the break in the strategy view, the cue cam lining up and a shot rolling,
+# another. `chgame gif` runs this and joins the clips.
+wait 110
+rec start 3
+wait 130
+rec stop 01_title
+say JP0
+rec start 3
+wait 80
+rec stop 02_versus
+tap A
+wait 20
+tap A
+wait 40
+tap SELECT
+wait 20
+# the break, straight down
+rec start 3
+say A 0 255
+wait 110
+rec stop 03_break
+idle 1
+tap SELECT
+wait 30
+# the cue cam: line up, shoot, follow
+rec start 4
+wait 20
+say C 255
+wait 150
+rec stop 04_cuecam
+idle 1
+rec start 4
+wait 12
+say C 255
+wait 150
+rec stop 05_pot

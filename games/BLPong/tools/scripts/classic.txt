@@ -1,0 +1,13 @@
+# A whole CLASSIC match against VEX in the strategy view, played by the AI.
+say JP00
+wait 10
+tap A
+wait 5
+tap SELECT
+say C 225
+untilpoint 30
+snap c01
+untilpoint 30
+snap c02
+untilover 60
+snap cresult

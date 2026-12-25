@@ -1,0 +1,33 @@
+# A first-time player: A through the screens, A at the tip, then the prompts
+# with the ball (debug J D hands it over at the top of the key).
+wait 10
+tap A
+tap A
+wait 10
+tap A
+wait 2
+snap n01_tipoff
+wait 66
+snap n02_jump_cue
+tap A
+wait 30
+snap n03_after_tip
+say J D
+wait 4
+snap n04_hold_a
+hold A
+wait 14
+snap n05_rising
+wait 6
+snap n06_let_go
+release
+wait 3
+snap n07_shot
+wait 40
+snap n08_after
+say J D
+wait 4
+tap RIGHT 2
+hold RIGHT
+wait 14
+snap n09_dunk_cue

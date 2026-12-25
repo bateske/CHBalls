@@ -1,0 +1,6 @@
+# Dead-time audit: a front nine against BIRDIE (CLUB), the human's shots by
+# the computer; prints the frames spent in each phase (no input to skip).
+say JP2
+tap A
+wait 10
+phases 9

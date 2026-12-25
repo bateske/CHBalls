@@ -1,0 +1,22 @@
+static const char goals[][2][9] = {
+    {"RAMP","BUMPS"},
+    {"DROPS","RAMP"},
+    {"DROPS","BUMPS"},
+    {"TOP BANK","RAMP"},
+    {"DROPS","BUMPS"},
+    {"DROPS","LANES"},
+    {"MID BANK","BUMPS"},
+    {"L RAMP","R RAMP"},
+    {"LAP 1","LAP 2"},
+    {"RAMPS","DROPS"},
+    {"DROPS","RAMP"},
+    {"BUMPS","RAMP"},
+    {"BUMPS","DROPS"},
+    {"RAMPS","BUMPS"},
+    {"DROPS","BUMPS"},
+    {"L SEAL","R SEAL"},
+    {"DROPS","4 LANES"},
+    {"L RAMP","R RAMP"},
+    {"KEYS","BUMPS"},
+};
+static const uint8_t challenge[]={1,2,3,2,3,3,3,1,1,1,1,2,2,2,2,2,3,1,3};

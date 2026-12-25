@@ -1,0 +1,248 @@
+# The README GIF: clips joined by `chgame gif` (docs/gameplay.gif, at most 1 MB),
+# every 3rd frame. The plays are real (no forced tiers or wind-ups: no `I`, no
+# `Y`, no `Z`): the frame numbers below are where they happen from these jumps
+# (the simulator repeats exactly). A change to the engine or the CPU's calls
+# moves them: re-find each clip's frames with `state` (the H line's sound
+# field: 5 THROW, 6 CATCH, 7 BREAK, 28 BOOST, 30 ZOOM2, 31 ZOOM3, 32 SCREECH,
+# 39 LAUNCH, 23 TD, 33 BLAMMO, 15 DIVE, 11 PERFECT) before re-recording. No
+# words float over the play (step t): the events named below are sounds; the
+# banners are the game's state (TOUCHDOWN!). Re-cut in step w (the GRIDIRON
+# pass): five clips, the title, then one real play from `J O` cut in three
+# (the pass; the boosted run and the skid; the touchdown and the slam), then
+# a defensive play from the bottom. (The juke clip went to make room: hits.txt
+# and ball.txt still show it.)
+#
+# 01 The title: the CPU's live play under the cover's lettering, PRESS A (its
+# pass flies on the arced trail); the menu; PLAY! and the opening kickoff
+# behind the wipe (you receive it: the view already turned).
+wait 20
+rec start 3
+wait 108
+tap A
+wait 24
+tap A
+wait 24
+rec stop 01_title
+# 02 The pass. One real play from `J O` (first and thirty at your 30), PASS
+# (the first card). The read: the back is the pick (his gold outline and
+# white strobe, the lock-on corners, his side arrow); LEFT: all of it jumps
+# to the left receiver, and the aim arc marches to him from the QB's hands
+# (the throw's parabola, its dots biggest and whitest at the top, its shadow
+# on the turf). A: the throw (its whirr) deep up the left side, the ball
+# growing with its height and its arced trail, thick and white hot at the
+# top, thinner and dimmer toward the ends, its shadow dotted under it. He
+# catches it, UP with B every 10, and breaks the tackle (the BREAK boing).
+say JO
+wait 10
+tap LEFT
+wait 4
+tap LEFT
+wait 4
+tap A
+wait 58
+rec start 3
+wait 2
+tap A
+wait 35
+tap LEFT
+wait 4
+tap A
+step 66
+hold UP
+step 2
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+rec stop 02_pass
+# 03 The boosted run and the skid (the same play, straight on). UP with B
+# every 10 ticks, free: BOOST, then ZOOM2, the sizzle at his hip building
+# from sparks to gold to rainbow. A weave at about 1,400 (UP+RIGHT, UP+LEFT,
+# UP+RIGHT): his run turns, so the shoes screech and the green turf flies
+# out to the sides and falls behind him (the skid: none on the straight
+# taps before or after it). Then straight up again, ZOOM3, toward VMAX.
+rec start 3
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 7
+hold UP+RIGHT
+step 2
+hold UP+RIGHT+B
+step 1
+hold UP+RIGHT
+step 7
+hold UP+LEFT
+step 2
+hold UP+LEFT+B
+step 1
+hold UP+LEFT
+step 9
+hold UP+RIGHT+B
+step 1
+hold UP+RIGHT
+step 7
+hold UP
+step 2
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+rec stop 03_skid_boost
+# 04 The touchdown and the slam (the same play). At VMAX up the field, into
+# the BOLTS' end zone: their name HUGE across it in a quiet checker of night
+# (its O and L fill the view), the goalpost on its end line with its post
+# and its embossed shadow; over the goal line (the half-speed glide),
+# TOUCHDOWN!, and he keeps rolling into the padded wall past the end zone at
+# about 1,200: the BLAMMO slam (its sound; the freeze on the smash frames,
+# the shake, the wall strobing, the rainbow and the fountain under
+# TOUCHDOWN!), the bounce off the wall, head over heels; RESULT holds until
+# he lies.
+rec start 3
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 9
+hold UP+B
+step 1
+hold UP
+step 1
+release
+rec stop 04_td_slam
+# 05 Defense, from the bottom: `J D`, CLOSE (the first card) against the
+# CPU's QB run. The view is turned (you are always at the bottom): the BOLTS
+# come down the screen at you. Your linebacker runs his job (the spy) and
+# you tap B every 8 ticks to close; the gold triangle over the QB within
+# 5 yd turns white with its "A" in the perfect band (1 to 2.2 yd): A, the
+# PERFECT crash and chime, the smash frame, the slow motion; the QB flies
+# back head over heels, lands, hops and skids to his rest point, and a
+# teammate piles on him there.
+say JD
+wait 25
+tap LEFT
+wait 2
+tap LEFT
+wait 2
+tap A
+release
+step 80
+rec start 3
+release
+step 20
+hold B
+step 1
+release
+step 7
+hold B
+step 1
+release
+step 7
+hold B
+step 1
+release
+step 7
+hold B
+step 1
+release
+step 7
+hold B
+step 1
+release
+step 7
+hold B
+step 1
+release
+step 3
+hold A
+step 1
+release
+step 96
+rec stop 05_defense_hit

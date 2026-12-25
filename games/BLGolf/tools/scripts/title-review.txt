@@ -1,0 +1,39 @@
+# Full palette shimmer cycle, menu re-entry, and return from course palette.
+wait 4
+rec start 2
+wait 96
+snap title
+rec stop 01_title_shimmer
+tap A
+wait 5
+snap menu
+tap B
+wait 13
+snap title_return
+say JG18
+say JPS0
+wait 25
+tap A
+wait 10
+snap course_palette
+tap START
+wait 5
+snap pause
+# Quit uses the pause menu's third row.
+tap DOWN
+tap DOWN
+tap A
+wait 10
+snap after_quit
+tap B
+wait 20
+snap title_after_course
+# Missing-card recovery should reload the image and restore palette animation.
+say Z1
+say JG0
+wait 5
+snap card_missing
+say Z0
+tap A
+wait 20
+snap title_recovered

@@ -1,0 +1,256 @@
+{
+  "generator": "tools/course_maps.py",
+  "format": "128x128 raw4bpp, even x low nibble",
+  "courses": [
+    {
+      "id": "pine_valley",
+      "name": "Pine Valley",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "82ea735ef2cf9d9b6a876d150930b1e83bf0014243a7eac10e1cb89ab5f54043",
+      "rotation_degrees": 21.0,
+      "metres_per_pixel": 12.631,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "cypress_point",
+      "name": "Cypress Point",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "075f73bf529644ee2361278ff17d68c5330a537a702e784db9295e83ca2930f2",
+      "rotation_degrees": 36.0,
+      "metres_per_pixel": 15.368,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "st_andrews_old",
+      "name": "St. Andrews (Old Course)",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "41f90421319c4012185f35c60e4a533d62a6c0188652ed38df82c5ccdc397c67",
+      "rotation_degrees": 84.0,
+      "metres_per_pixel": 19.496,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "royal_county_down",
+      "name": "Royal County Down (Championship)",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "97053f36738c1bcf7c0fcf7af95dfaf80f9151d990cadda59039537668bbe30b",
+      "rotation_degrees": 147.0,
+      "metres_per_pixel": 13.479,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "shinnecock_hills",
+      "name": "Shinnecock Hills",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "ee4c5898246969146e750c6a5b1678c89544f67dd11a56642cd30571014b6a21",
+      "rotation_degrees": 54.0,
+      "metres_per_pixel": 13.766,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "national_golf_links",
+      "name": "National Golf Links of America",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "45367668206c77f938398563aeb99d7779e293da4d809a4da8a0447be7658ff9",
+      "rotation_degrees": 48.0,
+      "metres_per_pixel": 18.225,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "royal_melbourne_west",
+      "name": "Royal Melbourne (West)",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "d5c7ecb534158f6349fed52ad11947b62fcec25eb5745eeea84e0c047e40d9ba",
+      "rotation_degrees": 12.0,
+      "metres_per_pixel": 13.538,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "augusta_national",
+      "name": "Augusta National",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "be3377668a074a7a0acc54f27b7de369191920c79f8eeb632bd6c3b9ab6d3504",
+      "rotation_degrees": 57.0,
+      "metres_per_pixel": 13.449,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "oakmont",
+      "name": "Oakmont",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "99e3bd1da19275b51ce0cea59488ad66041f3e31eafa09e7f7fce9a3737d48a8",
+      "rotation_degrees": 174.0,
+      "metres_per_pixel": 12.554,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "sand_hills",
+      "name": "Sand Hills",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "ee94f803523e403755647f9119277db3a59090a80da4405650b70c27a04d2674",
+      "rotation_degrees": 174.0,
+      "metres_per_pixel": 17.483,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "muirfield",
+      "name": "Muirfield",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "d419404a4fc762bb9a5660dd138052dbdd26312afc415c3ac675d52fd48c8d80",
+      "rotation_degrees": 147.0,
+      "metres_per_pixel": 12.067,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "royal_dornoch",
+      "name": "Royal Dornoch (Championship)",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "43594295204c27eafca745048293220161c0254f8798f49cdd26fd474c6a6681",
+      "rotation_degrees": 87.0,
+      "metres_per_pixel": 19.985,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "merion_east",
+      "name": "Merion (East)",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "c2186d0bc4a21945557699f10f0a4b8a3635647b110a7bbefcf92e287053bf15",
+      "rotation_degrees": 102.0,
+      "metres_per_pixel": 15.585,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "royal_portrush",
+      "name": "Royal Portrush (Dunluce)",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "6ef59f6e7d9836294ed6398e15e99dba9bceb6048453176c72994f2f162a2de0",
+      "rotation_degrees": 129.0,
+      "metres_per_pixel": 13.26,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "pebble_beach",
+      "name": "Pebble Beach",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "3d0e88f948de0f4b64a1a3559a661308ee6ee019cda58eaeb31ab52b4bcf0dbe",
+      "rotation_degrees": 9.0,
+      "metres_per_pixel": 18.485,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "fishers_island",
+      "name": "Fishers Island",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "f8929fad2200fd3d2245503c1bda537de73a86c1c471212b30cc39d1e9f03652",
+      "rotation_degrees": 126.0,
+      "metres_per_pixel": 16.784,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "chicago_golf_club",
+      "name": "Chicago Golf Club",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "3da6f6f8244a52dd212dffec0550062ee0738a7b4dbf8479cb0ad9e63b8fff47",
+      "rotation_degrees": 90.0,
+      "metres_per_pixel": 12.971,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "turnberry_ailsa",
+      "name": "Trump Turnberry (Ailsa)",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "59cf45057950db5a075acc84da6b719fdf035e71277a107d6dbd4653f47d0522",
+      "rotation_degrees": 60.0,
+      "metres_per_pixel": 17.362,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "tara_iti",
+      "name": "Tara Iti",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "bdf26f82cd8d4138ee5b540b2eaccf2ea00332963696701d2d416cdc34d6025d",
+      "rotation_degrees": 33.0,
+      "metres_per_pixel": 15.77,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "pinehurst_no2",
+      "name": "Pinehurst (No. 2)",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "93a1529fb6cd2c3d985d62e62fc3b38538496e81e2a6f000c38d5c08c20eda31",
+      "rotation_degrees": 141.0,
+      "metres_per_pixel": 16.418,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "los_angeles_north",
+      "name": "Los Angeles Country Club (North)",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "e38667219ce5e4ca977e49a9308a2bf0dbdac8576061be633596c09765c1455e",
+      "rotation_degrees": 54.0,
+      "metres_per_pixel": 13.443,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "sunningdale_old",
+      "name": "Sunningdale (Old)",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "59c1e062f3f822142525549b0ac67bb2a76d706d577c83334d46faad1186d075",
+      "rotation_degrees": 141.0,
+      "metres_per_pixel": 15.809,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "friars_head",
+      "name": "Friar's Head",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "0db4b737b6fcc5a86ba487403ce98fd2c8bb23131751d37fe49de9eeb8cdcc05",
+      "rotation_degrees": 51.0,
+      "metres_per_pixel": 14.759,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "kingston_heath",
+      "name": "Kingston Heath",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "01b2651aca2ca38db66bae4c2b3a18828a0d7788cc9d7697d247a3967af3c32f",
+      "rotation_degrees": 96.0,
+      "metres_per_pixel": 9.449,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    },
+    {
+      "id": "north_berwick_west",
+      "name": "North Berwick (West)",
+      "source_database_sha256": "c326e21fea53a83c43e00c71a1251ead154b3d35d9ae2e52171a1742c41081bb",
+      "pixel_sha256": "11dd2d3fd6f4ef923cf596449d663dce06aa34d8747c603ebad4dfb8d66566b5",
+      "rotation_degrees": 153.0,
+      "metres_per_pixel": 21.218,
+      "map_source": "projected source polygons and selected 18 routes",
+      "aerial_imagery_used": false
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+# Every screen once, each after its fade has cleared: title, menu, versus,
+# the flyover, overhead aiming (reticle, edge flag), 3D aiming, the swing
+# meter, the contact card, a drive in both views, the rival's turn, the
+# approach, the green in both views with the putt meter, pause, the
+# scorecard, and the results of a played-out round, solo and hotseat, the card message.
+wait 30
+snap title
+tap A
+wait 10
+snap menu
+tap UP
+tap UP
+tap UP
+wait 4
+snap menu_rival
+say JP2
+wait 60
+snap versus
+tap A
+wait 60
+snap flyover
+wait 200
+snap aimtop
+tap SELECT
+wait 30
+snap aim3d
+tap SELECT
+wait 30
+tap A 1
+wait 60
+snap swing
+tap A 1
+wait 2
+tap A 1
+wait 12
+snap contact
+tap A 1
+wait 40
+snap flight3d
+tap SELECT
+wait 30
+snap flighttop
+tap SELECT
+wait 30
+idle 1
+wait 1
+say C
+idle 30
+snap aim2
+tap SELECT
+wait 30
+snap aim2_3d
+say C
+wait 70
+snap approach
+idle 30
+snap green
+tap SELECT
+wait 30
+snap green3d
+tap A 1
+wait 60
+snap putt_meter
+tap B 1
+wait 30
+tap START
+wait 4
+snap pause
+tap START
+say C
+idle 4
+say C
+idle 4
+say C
+idle 4
+snap later
+say JK
+wait 40
+snap card
+say JPS3
+wait 30
+snap solo_intro
+tap A
+wait 240
+snap solo_aim
+round 99 60
+snap over
+say JPH
+wait 10
+tap A
+wait 30
+snap hotseat
+round 1 10
+snap hotseat_card
+# the card pulled out: choosing another course asks for it
+say JM
+say Z 1
+tap RIGHT
+wait 10
+snap no_card

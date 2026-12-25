@@ -1,0 +1,30 @@
+# The sizzle captures (EASY, a fresh save): the prompts, a run-up special
+# (the jersey burning gold in its window), its trail and hit, a knock-out.
+say JP5
+wait 25
+tap A
+say R
+wait 3
+snap hold_prompt
+hold LEFT
+wait 30
+release
+tap RIGHT 2
+wait 2
+tap RIGHT 2
+wait 8
+snap run
+wait 10
+snap power_window
+tap B 2
+wait 6
+snap special_release
+wait 6
+snap special_trail
+wait 10
+snap special_hit
+say C 1
+decided 2
+snap knockout
+wait 20
+snap knockout2
