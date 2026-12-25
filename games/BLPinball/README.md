@@ -4,6 +4,8 @@ Play 19 original tables. Light two goals, shoot the flashing scoop and keep thre
 
 ![Silver Circuit on Redline Rush](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/silver-circuit)**
+
 ## Controls
 
 | Button | Action |

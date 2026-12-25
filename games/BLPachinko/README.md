@@ -4,6 +4,8 @@ Neon pachinko for the CHGame handheld, a game of CHBalls.
 
 ![Pachinko](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/pachinko)**
+
 - **SD machine library.** Choose MACHINE in the menu. The original NEON HALL
   ships on the SD card; the framework supports up to 32 layouts with their own
   nails, pockets, deflectors, payouts, tuning, colours and best scores.

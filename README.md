@@ -18,6 +18,8 @@
 [![Platform][platform-shield]][chgame-url] [![Games][games-shield]](#the-games) [![Boards][boards-shield]](#getting-started) [![Flash][flash-shield]](#how-it-works) [![RAM][ram-shield]](#how-it-works)
 
 <p>
+  <a href="https://play.chgame.website/games/balls"><strong>▶ Play it in your browser</strong></a>
+  ·
   <a href="https://github.com/bateske/CHBalls/releases/latest"><strong>Download the cart »</strong></a>
   <br>
   <br>
@@ -280,6 +282,9 @@ These hold nearly everywhere:
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Getting started
+
+No handheld at hand? [Play the whole cart in your browser](https://play.chgame.website/games/balls).
+To put it on a CHGame:
 
 1. Download the latest release from the
    [Releases](https://github.com/bateske/CHBalls/releases/latest) page. Take

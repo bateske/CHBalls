@@ -5,6 +5,8 @@ it fly over the wall.
 
 ![Baseball gameplay](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/baseball)**
+
 ## Controls
 
 | Situation | A | B | D-pad |

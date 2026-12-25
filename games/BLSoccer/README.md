@@ -5,6 +5,8 @@ keeper, and wake the stadium.
 
 ![Soccer gameplay](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/soccer)**
+
 ## Controls
 
 | Button | Action |

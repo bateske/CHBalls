@@ -7,6 +7,8 @@ unforgiving clock, drawn in the collection's own neon style.
 
 ![Marble Rush](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/marble-rush)**
+
 - **Six courses**: WARM UP, INK ALLEY, GOO GARDEN, SKY WIRES, TOPSY TURVY
   and LAST ROLL, each following the layout of the corresponding original
   race. The original's framing shows the whole width of a course at half

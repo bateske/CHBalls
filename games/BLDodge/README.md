@@ -6,6 +6,8 @@ shots you earn with a run-up.
 
 ![Dodgeball](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/dodgeball)**
+
 - **Three on three, plus the outfield.** Each team has three inner players
   on its own half and three outfielders round the *other* half: one past
   each sideline and one past the end line. A throw can come from the

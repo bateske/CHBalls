@@ -4,6 +4,8 @@ Neon pool for the CHGame handheld, the first game of CHBalls.
 
 ![Pool](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/pool)**
+
 - **8-ball, 9-ball and practice**, against any of the six rivals (three
   levels) or a second player.
 - **Two views of one table.** SELECT switches between the strategy view

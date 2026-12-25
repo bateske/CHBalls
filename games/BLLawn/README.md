@@ -4,6 +4,8 @@ Four lawn games in one for the CHGame handheld, a game of CHBalls.
 
 ![Lawn](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/lawn-games)**
+
 - **Bocce, shuffleboard, curling and croquet** on one physics model, each
   against any of the six rivals (NANA is the lawn champion; three levels)
   or a second player.

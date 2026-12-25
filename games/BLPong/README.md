@@ -4,6 +4,8 @@ Neon pong for the CHGame handheld, a game of CHBalls.
 
 ![Pong](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/pong)**
+
 - **CLASSIC and REMIX.** Classic is pure pong: where the ball meets your
   paddle sets its angle (the edge sends it steeper and faster), and the
   rally speeds up. Remix gives the ball

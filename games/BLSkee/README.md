@@ -4,6 +4,8 @@ Neon skee-ball for the CHGame handheld, a game of CHBalls.
 
 ![Skee-Ball](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/skee-ball)**
+
 - **Nine balls a game** up a maple lane, over the hump and onto the board:
   the 40 cup in the middle of the 30 and 20 rings is the safe ball; the 50
   hole at the top and the two small 100 holes in the corners pay more, but

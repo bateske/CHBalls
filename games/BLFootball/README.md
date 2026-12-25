@@ -9,6 +9,8 @@ through the end zone and into the wall behind it. TOUCHDOWN!
 
 ![GRIDIRON gameplay](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/gridiron)**
+
 ## Controls
 
 | | |

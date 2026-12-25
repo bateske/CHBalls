@@ -4,6 +4,8 @@ Neon crazy golf for the CHGame handheld, a game of CHBalls.
 
 ![Mini Golf](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/mini-golf)**
+
 - **Nine holes**: ramps up to plateaus, sand, water, a windmill whose
   blades swat the ball, sliding bumpers and fixed posts, a tunnel and a
   speed pad.

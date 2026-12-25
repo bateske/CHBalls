@@ -4,6 +4,8 @@ Neon beer pong for the CHGame handheld, part of CHBalls.
 
 ![Beer Pong](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/beer-pong)**
+
 - **Ten cups (or six) a side**, filled with neon soda. You play one of the six rivals (three
   levels) or a second player on the same handheld.
 - **Two views.** SELECT switches between the strategy view, which looks straight down on the rack

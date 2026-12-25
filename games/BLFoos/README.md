@@ -4,6 +4,8 @@ Neon table football for the CHGame handheld, a game of CHBalls.
 
 ![Foosball](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/foosball)**
+
 - **A real table.** Eight rods and twenty-two men: goalie, defence,
   midfield and attack for each side, in the real order. A rod slides and
   spins; the men's feet are moving bodies in the ball physics, so a foot

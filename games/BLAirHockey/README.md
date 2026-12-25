@@ -4,6 +4,8 @@ Neon air hockey for the CHGame handheld, a CHBalls game.
 
 ![Air Hockey](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/air-hockey)**
+
 - **First to seven** against any of the six rivals (three levels), or sit
   back and watch VEX play LIAM.
 - **Fast, crisp physics.** The puck floats on air: almost no friction,

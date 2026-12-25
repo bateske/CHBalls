@@ -47,6 +47,8 @@ CHBalls game. An SD card with `GOLF.DAT` is required.
 
 ![Golf gameplay](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/golf)**
+
 The meters and the overhead reticle follow Golf Sunday by Johan Peitz
 (<https://www.lexaloffle.com/bbs/?tid=44343>): its putting bar's stepped
 shape, embossed rim and eased motion, and its turning dashed reticle,

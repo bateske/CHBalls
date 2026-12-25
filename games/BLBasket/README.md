@@ -6,6 +6,8 @@ match; your CPU teammate takes orders.
 
 ![Hoops gameplay](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/hoops)**
+
 ## Controls
 
 | Button | With the ball | Your teammate has it | On defence / loose ball |

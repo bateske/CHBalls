@@ -4,6 +4,8 @@ Neon ten-pin bowling for the CHGame handheld, a game of CHBalls.
 
 ![Bowling](docs/gameplay.gif)
 
+**[▶ Play it in your browser](https://play.chgame.website/games/bowling)**
+
 - **Ten frames, full scoring**: strikes, spares, the tenth frame's bonus
   balls, a scoresheet after every round. A quick five-frame game too.
 - **Against any of the six rivals** (three levels; BLAZE is the lanes'
