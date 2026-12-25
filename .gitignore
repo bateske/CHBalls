@@ -6,3 +6,6 @@ tools/chsim/build/
 
 # Previous local projects and packages kept outside normal build cleanup
 /.legacy/
+
+# This computer's own settings
+/.claude/

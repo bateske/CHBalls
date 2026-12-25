@@ -92,17 +92,17 @@ between them whenever you like.
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-      <a href="games/BLPinball/README.md#the-tables"><img src="games/BLPinball/docs/gameplay.gif" alt="Silver Circuit gameplay" width="256"></a><br>
+      <a href="games/BLPinball/README.md#the-tables"><img src="games/BLPinball/docs/gameplay.gif" alt="Silver Circuit gameplay" width="100%"></a><br>
       <strong><a href="games/BLPinball/README.md#the-tables">19 pinball tables</a></strong><br>
       <em>Silver Circuit.</em> Every table has its own painted art, layout and goals, and a three-ball multiball to earn.
     </td>
     <td width="33%" valign="top" align="center">
-      <a href="games/BLGolf/README.md#the-courses"><img src="games/BLGolf/docs/gameplay.gif" alt="Golf gameplay" width="256"></a><br>
+      <a href="games/BLGolf/README.md#the-courses"><img src="games/BLGolf/docs/gameplay.gif" alt="Golf gameplay" width="100%"></a><br>
       <strong><a href="games/BLGolf/README.md#the-courses">25 golf courses</a></strong><br>
       <em>Golf.</em> 450 holes laid out after the real ones, each course with its own colours, trees and horizon.
     </td>
     <td width="33%" valign="top" align="center">
-      <a href="games/BLMarble/README.md#the-courses"><img src="games/BLMarble/docs/gameplay.gif" alt="Marble Rush gameplay" width="256"></a><br>
+      <a href="games/BLMarble/README.md#the-courses"><img src="games/BLMarble/docs/gameplay.gif" alt="Marble Rush gameplay" width="100%"></a><br>
       <strong><a href="games/BLMarble/README.md#the-courses">An entertainment system classic</a></strong><br>
       <em>Marble Rush.</em> A faithful implementation: all six courses, the same hazards, the same momentum and the same unforgiving clock.
     </td>

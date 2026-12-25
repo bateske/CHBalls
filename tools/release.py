@@ -80,7 +80,7 @@ def main():
                                         encoding="utf-8", newline="\n")
     titles = ", ".join(g["title"].title() for g in games)
     (out / "NOTES.md").write_text(
-        f"# CHBalls {version}\n\n{len(games)} ball games for the CHGame handheld: {titles}.\n\n"
+        f"{len(games)} ball games for the CHGame handheld: {titles}.\n\n"
         "| File | For |\n|---|---|\n"
         f"| `{made[0].name}` | the cart, for CHGame's tools: every game for both boards |\n"
         + "".join(f"| `{p.name}` | a {BOARDS[b]} board: unzip it onto the root of a FAT32 microSD card |\n"
